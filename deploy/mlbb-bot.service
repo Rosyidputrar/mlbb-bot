@@ -1,0 +1,18 @@
+[Unit]
+Description=MLBB Stalker Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/mlbb-bot
+EnvironmentFile=/home/ubuntu/mlbb-bot/.env
+ExecStart=/usr/bin/env node src/index.mjs
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/home/ubuntu/mlbb-bot/bot.log
+StandardError=append:/home/ubuntu/mlbb-bot/bot.log
+
+[Install]
+WantedBy=multi-user.target

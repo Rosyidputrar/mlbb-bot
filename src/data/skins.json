@@ -1,0 +1,5382 @@
+{
+ "1011": {
+  "name": "Moonlight Archer",
+  "heroId": 1,
+  "category": "Basic"
+ },
+ "1012": {
+  "name": "Burning Bow",
+  "heroId": 1,
+  "category": "Elite"
+ },
+ "1013": {
+  "name": "Christmas Carnival",
+  "heroId": 1,
+  "category": "Christmas"
+ },
+ "1014": {
+  "name": "Captain Thorns",
+  "heroId": 1,
+  "category": "Starlight"
+ },
+ "1015": {
+  "name": "Honor",
+  "heroId": 1,
+  "category": "Limited"
+ },
+ "1016": {
+  "name": "Modena Butterfly",
+  "heroId": 1,
+  "category": "Legend"
+ },
+ "1017": {
+  "name": "Sweet Fantasy",
+  "heroId": 1,
+  "category": "Special"
+ },
+ "1018": {
+  "name": "Suzuhime",
+  "heroId": 1,
+  "category": "Special"
+ },
+ "1019": {
+  "name": "Jungle Ranger",
+  "heroId": 1,
+  "category": "Basic"
+ },
+ "1021": {
+  "name": "Bloody Beast",
+  "heroId": 2,
+  "category": "Basic"
+ },
+ "1022": {
+  "name": "Power Source",
+  "heroId": 2,
+  "category": "Basic"
+ },
+ "1023": {
+  "name": "Ghoul's Fury",
+  "heroId": 2,
+  "category": "Elite"
+ },
+ "1024": {
+  "name": "Savage Hunter",
+  "heroId": 2,
+  "category": "Elite"
+ },
+ "1025": {
+  "name": "God of Mountains",
+  "heroId": 2,
+  "category": "Collector"
+ },
+ "1026": {
+  "name": "Savage Pointguard",
+  "heroId": 2,
+  "category": "Special"
+ },
+ "1027": {
+  "name": "Bioroid",
+  "heroId": 2,
+  "category": "Starlight"
+ },
+ "1028": {
+  "name": "Infernal Warlord",
+  "heroId": 2,
+  "category": "Epic"
+ },
+ "1029": {
+  "name": "Razor Edge",
+  "heroId": 2,
+  "category": "Special"
+ },
+ "1031": {
+  "name": "Wandering Sword",
+  "heroId": 3,
+  "category": "Basic"
+ },
+ "1032": {
+  "name": "Golden Flash",
+  "heroId": 3,
+  "category": "Basic"
+ },
+ "1033": {
+  "name": "Force Warrior",
+  "heroId": 3,
+  "category": "Starlight"
+ },
+ "1034": {
+  "name": "Codename - Storm",
+  "heroId": 3,
+  "category": "Legend"
+ },
+ "1035": {
+  "name": "Fullmetal Ronin",
+  "heroId": 3,
+  "category": "Elite"
+ },
+ "1036": {
+  "name": "S.A.B.E.R. Regulator",
+  "heroId": 3,
+  "category": "Epic"
+ },
+ "1037": {
+  "name": "Onimaru",
+  "heroId": 3,
+  "category": "Luckybox"
+ },
+ "1038": {
+  "name": "Silver Edge",
+  "heroId": 3,
+  "category": "Basic"
+ },
+ "1039": {
+  "name": "Iron Hound",
+  "heroId": 3,
+  "category": "Starlight"
+ },
+ "1041": {
+  "name": "Queen of Blood",
+  "heroId": 4,
+  "category": "Basic"
+ },
+ "1042": {
+  "name": "Spirit Woman",
+  "heroId": 4,
+  "category": "Elite"
+ },
+ "1043": {
+  "name": "Wizardry Teacher",
+  "heroId": 4,
+  "category": "Luckybox"
+ },
+ "1044": {
+  "name": "Divine Owl",
+  "heroId": 4,
+  "category": "Special"
+ },
+ "1045": {
+  "name": "Steam Glider",
+  "heroId": 4,
+  "category": "Starlight"
+ },
+ "1046": {
+  "name": "Jade Empress",
+  "heroId": 4,
+  "category": "Season"
+ },
+ "1047": {
+  "name": "Darknet Temptress",
+  "heroId": 4,
+  "category": "Epic"
+ },
+ "1048": {
+  "name": "Dreaming Monarch",
+  "heroId": 4,
+  "category": "Collector"
+ },
+ "1051": {
+  "name": "Sweet Leonin",
+  "heroId": 5,
+  "category": "Basic"
+ },
+ "1052": {
+  "name": "Clockwork Maid",
+  "heroId": 5,
+  "category": "Elite"
+ },
+ "1053": {
+  "name": "Graveyard Party",
+  "heroId": 5,
+  "category": "Season"
+ },
+ "1054": {
+  "name": "Slumber Party",
+  "heroId": 5,
+  "category": "Elite"
+ },
+ "1055": {
+  "name": "Wind Fairy",
+  "heroId": 5,
+  "category": "MPL"
+ },
+ "1056": {
+  "name": "Mecha Baby",
+  "heroId": 5,
+  "category": "Epic"
+ },
+ "1057": {
+  "name": "Summer Fun",
+  "heroId": 5,
+  "category": "Summer"
+ },
+ "1058": {
+  "name": "Aqua Pura",
+  "heroId": 5,
+  "category": "Collector"
+ },
+ "1059": {
+  "name": "Cyclone Clash",
+  "heroId": 5,
+  "category": "Starlight"
+ },
+ "1061": {
+  "name": "Warrior of Dawn",
+  "heroId": 6,
+  "category": "Basic"
+ },
+ "1062": {
+  "name": "Dark Guardian",
+  "heroId": 6,
+  "category": "Elite"
+ },
+ "1063": {
+  "name": "Fallen Guard",
+  "heroId": 6,
+  "category": "Elite"
+ },
+ "1064": {
+  "name": "Wyrmslayer",
+  "heroId": 6,
+  "category": "Season"
+ },
+ "1065": {
+  "name": "Lightborn - Defender",
+  "heroId": 6,
+  "category": "Lightborn"
+ },
+ "1066": {
+  "name": "Steel Guardian",
+  "heroId": 6,
+  "category": "Basic"
+ },
+ "1067": {
+  "name": "Gold Baron",
+  "heroId": 6,
+  "category": "Special"
+ },
+ "1068": {
+  "name": "Galactic Marshal",
+  "heroId": 6,
+  "category": "Starlight"
+ },
+ "1069": {
+  "name": "Pasha of Justice",
+  "heroId": 6,
+  "category": "Special"
+ },
+ "1071": {
+  "name": "Demon Hunter",
+  "heroId": 7,
+  "category": "Basic"
+ },
+ "1072": {
+  "name": "Lone Hero",
+  "heroId": 7,
+  "category": "Basic"
+ },
+ "1073": {
+  "name": "Fiery Inferno",
+  "heroId": 7,
+  "category": "Season"
+ },
+ "1074": {
+  "name": "Child of the Fall",
+  "heroId": 7,
+  "category": "Luckybox"
+ },
+ "1075": {
+  "name": "Viscount",
+  "heroId": 7,
+  "category": "Starlight"
+ },
+ "1076": {
+  "name": "Romantic Fantasy",
+  "heroId": 7,
+  "category": "Special"
+ },
+ "1077": {
+  "name": "Obsidian Blade",
+  "heroId": 7,
+  "category": "Legend"
+ },
+ "1078": {
+  "name": "Empire Agent",
+  "heroId": 7,
+  "category": "Basic"
+ },
+ "1079": {
+  "name": "Lightborn - Striker",
+  "heroId": 7,
+  "category": "Lightborn"
+ },
+ "1081": {
+  "name": "Shadow Blade",
+  "heroId": 8,
+  "category": "Basic"
+ },
+ "1082": {
+  "name": "Phantom Blade",
+  "heroId": 8,
+  "category": "Elite"
+ },
+ "1083": {
+  "name": "Christmas Carnival",
+  "heroId": 8,
+  "category": "Christmas"
+ },
+ "1084": {
+  "name": "Black Pearl",
+  "heroId": 8,
+  "category": "Starlight"
+ },
+ "1085": {
+  "name": "Spider Lily",
+  "heroId": 8,
+  "category": "Elite"
+ },
+ "1086": {
+  "name": "Doom Duelist",
+  "heroId": 8,
+  "category": "Luckybox"
+ },
+ "1087": {
+  "name": "Leona",
+  "heroId": 8,
+  "category": "KOF"
+ },
+ "1088": {
+  "name": "Gemini - Halo",
+  "heroId": 8,
+  "category": "Zodiac"
+ },
+ "1089": {
+  "name": "Blood Moon",
+  "heroId": 8,
+  "category": "Basic"
+ },
+ "1091": {
+  "name": "Panda Warrior",
+  "heroId": 9,
+  "category": "Basic"
+ },
+ "1092": {
+  "name": "Summer Party",
+  "heroId": 9,
+  "category": "Summer"
+ },
+ "1093": {
+  "name": "Monk",
+  "heroId": 9,
+  "category": "Elite"
+ },
+ "1094": {
+  "name": "Akazonae Samurai",
+  "heroId": 9,
+  "category": "Starlight"
+ },
+ "1095": {
+  "name": "Imperial Assassin",
+  "heroId": 9,
+  "category": "Luckybox"
+ },
+ "1096": {
+  "name": "Stream Recluse",
+  "heroId": 9,
+  "category": "Elite"
+ },
+ "1097": {
+  "name": "Street Enforcer",
+  "heroId": 9,
+  "category": "Season"
+ },
+ "1098": {
+  "name": "Kung Fu Panda",
+  "heroId": 9,
+  "category": "Kung Fu Panda"
+ },
+ "1099": {
+  "name": "Pumpkin Brawler",
+  "heroId": 9,
+  "category": "Special"
+ },
+ "1101": {
+  "name": "Frozen Warrior",
+  "heroId": 10,
+  "category": "Basic"
+ },
+ "1102": {
+  "name": "Masterchef",
+  "heroId": 10,
+  "category": "Special"
+ },
+ "1103": {
+  "name": "Apocalypse",
+  "heroId": 10,
+  "category": "Starlight"
+ },
+ "1104": {
+  "name": "Locomotive",
+  "heroId": 10,
+  "category": "Season"
+ },
+ "1105": {
+  "name": "Wheatfield Nightmare",
+  "heroId": 10,
+  "category": "Special"
+ },
+ "1106": {
+  "name": "Valhalla Ruler",
+  "heroId": 10,
+  "category": "Luckybox"
+ },
+ "1107": {
+  "name": "Blazing Axe",
+  "heroId": 10,
+  "category": "Epic"
+ },
+ "1108": {
+  "name": "Bone Crusher",
+  "heroId": 10,
+  "category": "Basic"
+ },
+ "1109": {
+  "name": "King of Hell",
+  "heroId": 10,
+  "category": "Legend"
+ },
+ "1111": {
+  "name": "Frozen King",
+  "heroId": 11,
+  "category": "Basic"
+ },
+ "1112": {
+  "name": "Castle Master",
+  "heroId": 11,
+  "category": "Epic"
+ },
+ "1113": {
+  "name": "Deep Sea Monster",
+  "heroId": 11,
+  "category": "Basic"
+ },
+ "1114": {
+  "name": "Warlord",
+  "heroId": 11,
+  "category": "Season"
+ },
+ "1115": {
+  "name": "Underworld Outlaw",
+  "heroId": 11,
+  "category": "Elite"
+ },
+ "1116": {
+  "name": "Soul Defiler",
+  "heroId": 11,
+  "category": "Epic"
+ },
+ "1117": {
+  "name": "Lord of Scalding Seas",
+  "heroId": 11,
+  "category": "Starlight"
+ },
+ "1118": {
+  "name": "Mr. Krabs",
+  "heroId": 11,
+  "category": "SpongeBob"
+ },
+ "1121": {
+  "name": "The Protector",
+  "heroId": 12,
+  "category": "Basic"
+ },
+ "1122": {
+  "name": "Vanguard Elite",
+  "heroId": 12,
+  "category": "Elite"
+ },
+ "1123": {
+  "name": "Best DJ",
+  "heroId": 12,
+  "category": "Special"
+ },
+ "1124": {
+  "name": "Street Football",
+  "heroId": 12,
+  "category": "Elite"
+ },
+ "1125": {
+  "name": "The Falcon",
+  "heroId": 12,
+  "category": "Special"
+ },
+ "1126": {
+  "name": "Firebolt",
+  "heroId": 12,
+  "category": "M Series"
+ },
+ "1127": {
+  "name": "Street Hype",
+  "heroId": 12,
+  "category": "Starlight"
+ },
+ "1128": {
+  "name": "Halo Striker",
+  "heroId": 12,
+  "category": "Neymar Jr"
+ },
+ "1129": {
+  "name": "Neymar Jr",
+  "heroId": 12,
+  "category": "Neymar Jr"
+ },
+ "1131": {
+  "name": "West Justice",
+  "heroId": 13,
+  "category": "Basic"
+ },
+ "1132": {
+  "name": "Summer Blast",
+  "heroId": 13,
+  "category": "Summer"
+ },
+ "1133": {
+  "name": "Guns and Roses",
+  "heroId": 13,
+  "category": "Special"
+ },
+ "1134": {
+  "name": "Rock and Roll",
+  "heroId": 13,
+  "category": "Starlight"
+ },
+ "1135": {
+  "name": "Badminton Champion",
+  "heroId": 13,
+  "category": "Special"
+ },
+ "1136": {
+  "name": "Witch Hunter",
+  "heroId": 13,
+  "category": "Season"
+ },
+ "1137": {
+  "name": "Shadow Omen",
+  "heroId": 13,
+  "category": "M Series"
+ },
+ "1138": {
+  "name": "Operator CL",
+  "heroId": 13,
+  "category": "Starlight"
+ },
+ "1139": {
+  "name": "Crimson Blast",
+  "heroId": 13,
+  "category": "Collector"
+ },
+ "1141": {
+  "name": "Wings of Holiness",
+  "heroId": 14,
+  "category": "Basic"
+ },
+ "1142": {
+  "name": "Fertility Goddess",
+  "heroId": 14,
+  "category": "Elite"
+ },
+ "1143": {
+  "name": "Flower Fairy",
+  "heroId": 14,
+  "category": "Epic"
+ },
+ "1144": {
+  "name": "Biomedic",
+  "heroId": 14,
+  "category": "MPL"
+ },
+ "1145": {
+  "name": "S.A.B.E.R. Savior",
+  "heroId": 14,
+  "category": "Epic"
+ },
+ "1146": {
+  "name": "Star Chaser",
+  "heroId": 14,
+  "category": "Season"
+ },
+ "1147": {
+  "name": "Angelic Sonata",
+  "heroId": 14,
+  "category": "Christmas"
+ },
+ "1148": {
+  "name": "Seraphic Selfie",
+  "heroId": 14,
+  "category": "Sparkle"
+ },
+ "1149": {
+  "name": "Bloom of Abundance",
+  "heroId": 14,
+  "category": "Lunar Fest"
+ },
+ "1151": {
+  "name": "Lightning Weaver",
+  "heroId": 15,
+  "category": "Basic"
+ },
+ "1152": {
+  "name": "Lightning Magister",
+  "heroId": 15,
+  "category": "Basic"
+ },
+ "1153": {
+  "name": "Christmas Carnival",
+  "heroId": 15,
+  "category": "Christmas"
+ },
+ "1154": {
+  "name": "Emerald Enchantress",
+  "heroId": 15,
+  "category": "Luckybox"
+ },
+ "1155": {
+  "name": "Vivo Selfie Goddess",
+  "heroId": 15,
+  "category": "Limited"
+ },
+ "1156": {
+  "name": "Countess Scarlet",
+  "heroId": 15,
+  "category": "Season"
+ },
+ "1157": {
+  "name": "Cosmic Voyage",
+  "heroId": 15,
+  "category": "Starlight"
+ },
+ "1158": {
+  "name": "Atomic Pop Eudora",
+  "heroId": 15,
+  "category": "Atomic"
+ },
+ "1159": {
+  "name": "Dragon of Azure Water",
+  "heroId": 15,
+  "category": "Epic"
+ },
+ "1161": {
+  "name": "Spear of the Dragon",
+  "heroId": 16,
+  "category": "Basic"
+ },
+ "1162": {
+  "name": "Elite Warrior",
+  "heroId": 16,
+  "category": "Elite"
+ },
+ "1163": {
+  "name": "Glorious General",
+  "heroId": 16,
+  "category": "Epic"
+ },
+ "1164": {
+  "name": "Eastern Warrior",
+  "heroId": 16,
+  "category": "Starlight"
+ },
+ "1165": {
+  "name": "Blazing Lancer",
+  "heroId": 16,
+  "category": "Elite"
+ },
+ "1166": {
+  "name": "Changbanpo Commander",
+  "heroId": 16,
+  "category": "Luckybox"
+ },
+ "1167": {
+  "name": "Christmas Carnival",
+  "heroId": 16,
+  "category": "Christmas"
+ },
+ "1168": {
+  "name": "Loyal Spear",
+  "heroId": 16,
+  "category": "Basic"
+ },
+ "1169": {
+  "name": "Summer Waves",
+  "heroId": 16,
+  "category": "Summer"
+ },
+ "1171": {
+  "name": "Blade Dancer",
+  "heroId": 17,
+  "category": "Basic"
+ },
+ "1172": {
+  "name": "Campus Youth",
+  "heroId": 17,
+  "category": "Elite"
+ },
+ "1173": {
+  "name": "Punk Princess",
+  "heroId": 17,
+  "category": "Season"
+ },
+ "1174": {
+  "name": "Skylark",
+  "heroId": 17,
+  "category": "Luckybox"
+ },
+ "1175": {
+  "name": "Royal Cavalry",
+  "heroId": 17,
+  "category": "Starlight"
+ },
+ "1176": {
+  "name": "Summer Rescue",
+  "heroId": 17,
+  "category": "Summer"
+ },
+ "1177": {
+  "name": "Lightborn - Ranger",
+  "heroId": 17,
+  "category": "Lightborn"
+ },
+ "1178": {
+  "name": "Christmas Carnival",
+  "heroId": 17,
+  "category": "Christmas"
+ },
+ "1179": {
+  "name": "Imperial Warrior",
+  "heroId": 17,
+  "category": "Basic"
+ },
+ "1181": {
+  "name": "Energy Gunner",
+  "heroId": 18,
+  "category": "Basic"
+ },
+ "1182": {
+  "name": "Green Flash",
+  "heroId": 18,
+  "category": "Basic"
+ },
+ "1183": {
+  "name": "Bunny Babe",
+  "heroId": 18,
+  "category": "Starlight"
+ },
+ "1184": {
+  "name": "Cannon and Roses",
+  "heroId": 18,
+  "category": "Special"
+ },
+ "1185": {
+  "name": "Blue Specter",
+  "heroId": 18,
+  "category": "Basic"
+ },
+ "1186": {
+  "name": "Classic Malefic Gunner",
+  "heroId": 18,
+  "category": "Basic"
+ },
+ "1187": {
+  "name": "S.A.B.E.R. Breacher",
+  "heroId": 18,
+  "category": "Epic"
+ },
+ "1188": {
+  "name": "Blazing Gun",
+  "heroId": 18,
+  "category": "Epic"
+ },
+ "1189": {
+  "name": "Miss Hikari",
+  "heroId": 18,
+  "category": "Aspirants"
+ },
+ "1191": {
+  "name": "Son of Minos",
+  "heroId": 19,
+  "category": "Basic"
+ },
+ "1192": {
+  "name": "Bursting Yama",
+  "heroId": 19,
+  "category": "Elite"
+ },
+ "1193": {
+  "name": "Orbiter",
+  "heroId": 19,
+  "category": "Season"
+ },
+ "1194": {
+  "name": "Sacred Hammer",
+  "heroId": 19,
+  "category": "Elite"
+ },
+ "1195": {
+  "name": "Taurus",
+  "heroId": 19,
+  "category": "Zodiac"
+ },
+ "1196": {
+  "name": "Dreadnought",
+  "heroId": 19,
+  "category": "Special"
+ },
+ "1197": {
+  "name": "Nether Overseer",
+  "heroId": 19,
+  "category": "Epic"
+ },
+ "1198": {
+  "name": "Minotaur's New Skin",
+  "heroId": 19,
+  "category": "Starlight"
+ },
+ "1201": {
+  "name": "Steel Elf",
+  "heroId": 20,
+  "category": "Basic"
+ },
+ "1202": {
+  "name": "Soldier in Training",
+  "heroId": 20,
+  "category": "Elite"
+ },
+ "1203": {
+  "name": "Impish Trickster",
+  "heroId": 20,
+  "category": "Special"
+ },
+ "1204": {
+  "name": "Lion Dance",
+  "heroId": 20,
+  "category": "Lunar Fest"
+ },
+ "1205": {
+  "name": "Special Op",
+  "heroId": 20,
+  "category": "Basic"
+ },
+ "1206": {
+  "name": "Genki Slam",
+  "heroId": 20,
+  "category": "Special"
+ },
+ "1207": {
+  "name": "Starwatcher",
+  "heroId": 20,
+  "category": "Special"
+ },
+ "1208": {
+  "name": "Astro Mallet",
+  "heroId": 20,
+  "category": "Special"
+ },
+ "1209": {
+  "name": "Angelic Fan",
+  "heroId": 20,
+  "category": "Anniversary"
+ },
+ "1211": {
+  "name": "Crimson Shadow",
+  "heroId": 21,
+  "category": "Basic"
+ },
+ "1212": {
+  "name": "Spacetime Shadow",
+  "heroId": 21,
+  "category": "Basic"
+ },
+ "1213": {
+  "name": "Future Enforcer",
+  "heroId": 21,
+  "category": "Elite"
+ },
+ "1214": {
+  "name": "Sushi Master",
+  "heroId": 21,
+  "category": "Special"
+ },
+ "1215": {
+  "name": "Experiment 21",
+  "heroId": 21,
+  "category": "Epic"
+ },
+ "1216": {
+  "name": "Shadow of Obscurity",
+  "heroId": 21,
+  "category": "Luckybox"
+ },
+ "1217": {
+  "name": "Biological Weapon",
+  "heroId": 21,
+  "category": "Starlight"
+ },
+ "1218": {
+  "name": "Shura",
+  "heroId": 21,
+  "category": "Dawning Stars"
+ },
+ "1219": {
+  "name": "Techie Ninja",
+  "heroId": 21,
+  "category": "Elite"
+ },
+ "1221": {
+  "name": "Valkyrie",
+  "heroId": 22,
+  "category": "Basic"
+ },
+ "1222": {
+  "name": "Dark Rose",
+  "heroId": 22,
+  "category": "Basic"
+ },
+ "1223": {
+  "name": "Dragon Hunter",
+  "heroId": 22,
+  "category": "Starlight"
+ },
+ "1224": {
+  "name": "Beach Sweetheart",
+  "heroId": 22,
+  "category": "Summer"
+ },
+ "1225": {
+  "name": "War Angel",
+  "heroId": 22,
+  "category": "Luckybox"
+ },
+ "1226": {
+  "name": "Gladiator",
+  "heroId": 22,
+  "category": "Elite"
+ },
+ "1227": {
+  "name": "Christmas Carnival",
+  "heroId": 22,
+  "category": "Christmas"
+ },
+ "1228": {
+  "name": "Raven Shogun",
+  "heroId": 22,
+  "category": "Epic"
+ },
+ "1229": {
+  "name": "S.A.B.E.R. Manhunter",
+  "heroId": 22,
+  "category": "Epic"
+ },
+ "1231": {
+  "name": "Professor of the Mystics",
+  "heroId": 23,
+  "category": "Basic"
+ },
+ "1232": {
+  "name": "Professor of Hell",
+  "heroId": 23,
+  "category": "Basic"
+ },
+ "1233": {
+  "name": "Christmas Carnival",
+  "heroId": 23,
+  "category": "Christmas"
+ },
+ "1234": {
+  "name": "Conqueror",
+  "heroId": 23,
+  "category": "Legend"
+ },
+ "1235": {
+  "name": "No.1 Controller",
+  "heroId": 23,
+  "category": "Epic"
+ },
+ "1236": {
+  "name": "New Baron",
+  "heroId": 23,
+  "category": "Season"
+ },
+ "1237": {
+  "name": "Cyber Hacker",
+  "heroId": 23,
+  "category": "Epic"
+ },
+ "1238": {
+  "name": "Imperator Vitalis",
+  "heroId": 23,
+  "category": "Starlight"
+ },
+ "1239": {
+  "name": "Techno Hazard",
+  "heroId": 23,
+  "category": "Special"
+ },
+ "1241": {
+  "name": "Bright Claw",
+  "heroId": 24,
+  "category": "Basic"
+ },
+ "1242": {
+  "name": "Glass Blade",
+  "heroId": 24,
+  "category": "Basic"
+ },
+ "1243": {
+  "name": "Phantom Dancer",
+  "heroId": 24,
+  "category": "Starlight"
+ },
+ "1244": {
+  "name": "Deadly Mamba",
+  "heroId": 24,
+  "category": "Elite"
+ },
+ "1245": {
+  "name": "Midnight Raven",
+  "heroId": 24,
+  "category": "Special"
+ },
+ "1246": {
+  "name": "Grim Strangler",
+  "heroId": 24,
+  "category": "Special"
+ },
+ "1247": {
+  "name": "Cyber Spectre",
+  "heroId": 24,
+  "category": "Mistbenders"
+ },
+ "1248": {
+  "name": "Warrioress Paragon",
+  "heroId": 24,
+  "category": "Collector"
+ },
+ "1249": {
+  "name": "Soul Huntress",
+  "heroId": 24,
+  "category": "Epic"
+ },
+ "1251": {
+  "name": "Onmyouji Master",
+  "heroId": 25,
+  "category": "Basic"
+ },
+ "1252": {
+  "name": "Flower Season",
+  "heroId": 25,
+  "category": "Basic"
+ },
+ "1253": {
+  "name": "Cherry Witch",
+  "heroId": 25,
+  "category": "Special"
+ },
+ "1254": {
+  "name": "Summer Festival",
+  "heroId": 25,
+  "category": "Summer"
+ },
+ "1255": {
+  "name": "Dragon Maiden",
+  "heroId": 25,
+  "category": "Luckybox"
+ },
+ "1256": {
+  "name": "Rainy Walk",
+  "heroId": 25,
+  "category": "Starlight"
+ },
+ "1257": {
+  "name": "Water Lily",
+  "heroId": 25,
+  "category": "Epic"
+ },
+ "1258": {
+  "name": "Exorcist Kagura",
+  "heroId": 25,
+  "category": "Exorcist"
+ },
+ "1259": {
+  "name": "Beyond the Clouds Kagura",
+  "heroId": 25,
+  "category": "Beyond the Clouds"
+ },
+ "1261": {
+  "name": "Kung Fu Boy",
+  "heroId": 26,
+  "category": "Basic"
+ },
+ "1262": {
+  "name": "Hip-hop Boy",
+  "heroId": 26,
+  "category": "Basic"
+ },
+ "1263": {
+  "name": "Dragon Boy",
+  "heroId": 26,
+  "category": "Luckybox"
+ },
+ "1264": {
+  "name": "King of Muay Thai",
+  "heroId": 26,
+  "category": "Elite"
+ },
+ "1265": {
+  "name": "Furious Tiger",
+  "heroId": 26,
+  "category": "Special"
+ },
+ "1266": {
+  "name": "Iori Yagami",
+  "heroId": 26,
+  "category": "KOF"
+ },
+ "1267": {
+  "name": "Go Ballistic",
+  "heroId": 26,
+  "category": "Starlight"
+ },
+ "1268": {
+  "name": "Thunderfist",
+  "heroId": 26,
+  "category": "M Series"
+ },
+ "1269": {
+  "name": "S.T.U.N. Chou",
+  "heroId": 26,
+  "category": "S.T.U.N."
+ },
+ "1271": {
+  "name": "Monkey King",
+  "heroId": 27,
+  "category": "Basic"
+ },
+ "1272": {
+  "name": "Battle Buddha",
+  "heroId": 27,
+  "category": "Elite"
+ },
+ "1273": {
+  "name": "Rock Star",
+  "heroId": 27,
+  "category": "Special"
+ },
+ "1274": {
+  "name": "Street Legend",
+  "heroId": 27,
+  "category": "Special"
+ },
+ "1275": {
+  "name": "Simian Curse",
+  "heroId": 27,
+  "category": "Starlight"
+ },
+ "1276": {
+  "name": "Celestial Outlaw",
+  "heroId": 27,
+  "category": "Basic"
+ },
+ "1277": {
+  "name": "Spring Blessings",
+  "heroId": 27,
+  "category": "Lunar Fest"
+ },
+ "1278": {
+  "name": "Wicked Flames",
+  "heroId": 27,
+  "category": "Collector"
+ },
+ "1279": {
+  "name": "Queller of Chaos",
+  "heroId": 27,
+  "category": "Epic"
+ },
+ "1281": {
+  "name": "Blade of Enmity",
+  "heroId": 28,
+  "category": "Basic"
+ },
+ "1282": {
+  "name": "Onimusha Commander",
+  "heroId": 28,
+  "category": "Luckybox"
+ },
+ "1283": {
+  "name": "Fierce Dragon",
+  "heroId": 28,
+  "category": "Basic"
+ },
+ "1284": {
+  "name": "Sea Gladiator",
+  "heroId": 28,
+  "category": "Season"
+ },
+ "1285": {
+  "name": "Crimson Warrior",
+  "heroId": 28,
+  "category": "Special"
+ },
+ "1286": {
+  "name": "General Void",
+  "heroId": 28,
+  "category": "M Series"
+ },
+ "1287": {
+  "name": "Star Enforcer",
+  "heroId": 28,
+  "category": "Starlight"
+ },
+ "1288": {
+  "name": "Mecha-King Perseus",
+  "heroId": 28,
+  "category": "Collector"
+ },
+ "1289": {
+  "name": "Revenant of Roses",
+  "heroId": 28,
+  "category": "Legend"
+ },
+ "1291": {
+  "name": "Little Red Hood",
+  "heroId": 29,
+  "category": "Basic"
+ },
+ "1292": {
+  "name": "Cat Girl",
+  "heroId": 29,
+  "category": "Basic"
+ },
+ "1293": {
+  "name": "Hidden Orchid Butterfly",
+  "heroId": 29,
+  "category": "Elite"
+ },
+ "1294": {
+  "name": "Edelweiss",
+  "heroId": 29,
+  "category": "Elite"
+ },
+ "1295": {
+  "name": "Lady Zombie",
+  "heroId": 29,
+  "category": "Luckybox"
+ },
+ "1296": {
+  "name": "Pirate Parrot",
+  "heroId": 29,
+  "category": "Starlight"
+ },
+ "1297": {
+  "name": "Prismatic Plume",
+  "heroId": 29,
+  "category": "Collector"
+ },
+ "1298": {
+  "name": "Mecha Maiden",
+  "heroId": 29,
+  "category": "Aspirants"
+ },
+ "1299": {
+  "name": "Soul Reaper",
+  "heroId": 29,
+  "category": "Special"
+ },
+ "1301": {
+  "name": "Paenlong Legend",
+  "heroId": 30,
+  "category": "Basic"
+ },
+ "1302": {
+  "name": "Major General",
+  "heroId": 30,
+  "category": "Basic"
+ },
+ "1303": {
+  "name": "Apocalypse Agent",
+  "heroId": 30,
+  "category": "Elite"
+ },
+ "1304": {
+  "name": "Roguish Ranger",
+  "heroId": 30,
+  "category": "Elite"
+ },
+ "1305": {
+  "name": "Lone Destructor",
+  "heroId": 30,
+  "category": "Collector"
+ },
+ "1306": {
+  "name": "Azure Sentry",
+  "heroId": 30,
+  "category": "Starlight"
+ },
+ "1307": {
+  "name": "Fleet Warden",
+  "heroId": 30,
+  "category": "Epic"
+ },
+ "1308": {
+  "name": "Surging Torrent",
+  "heroId": 30,
+  "category": "Season"
+ },
+ "1309": {
+  "name": "Wavebreaker",
+  "heroId": 30,
+  "category": "Special"
+ },
+ "1311": {
+  "name": "Spear of Quiescence",
+  "heroId": 31,
+  "category": "Basic"
+ },
+ "1312": {
+  "name": "Spear of Bone Dragon",
+  "heroId": 31,
+  "category": "Basic"
+ },
+ "1313": {
+  "name": "Snake Eye Commander",
+  "heroId": 31,
+  "category": "Starlight"
+ },
+ "1314": {
+  "name": "Yasha",
+  "heroId": 31,
+  "category": "Season"
+ },
+ "1315": {
+  "name": "Javelin Champion",
+  "heroId": 31,
+  "category": "Special"
+ },
+ "1316": {
+  "name": "Twilight Dragon",
+  "heroId": 31,
+  "category": "Luckybox"
+ },
+ "1317": {
+  "name": "Decapitator",
+  "heroId": 31,
+  "category": "Elite"
+ },
+ "1318": {
+  "name": "Blood Spear",
+  "heroId": 31,
+  "category": "Epic"
+ },
+ "1319": {
+  "name": "Doom Incarnate",
+  "heroId": 31,
+  "category": "M Series"
+ },
+ "1321": {
+  "name": "Wild Engine",
+  "heroId": 32,
+  "category": "Basic"
+ },
+ "1322": {
+  "name": "Fire Chief",
+  "heroId": 32,
+  "category": "Basic"
+ },
+ "1323": {
+  "name": "S.A.B.E.R. Automata",
+  "heroId": 32,
+  "category": "Epic"
+ },
+ "1324": {
+  "name": "Jeepney Racer",
+  "heroId": 32,
+  "category": "Elite"
+ },
+ "1325": {
+  "name": "Wreck King",
+  "heroId": 32,
+  "category": "Luckybox"
+ },
+ "1326": {
+  "name": "Death Ride",
+  "heroId": 32,
+  "category": "Special"
+ },
+ "1327": {
+  "name": "Optimus Prime",
+  "heroId": 32,
+  "category": "Transformers"
+ },
+ "1328": {
+  "name": "Starblazer",
+  "heroId": 32,
+  "category": "Anniversary"
+ },
+ "1329": {
+  "name": "Sovereign of Realms",
+  "heroId": 32,
+  "category": "Legend"
+ },
+ "1331": {
+  "name": "Starsoul Magician",
+  "heroId": 33,
+  "category": "Basic"
+ },
+ "1332": {
+  "name": "Exorcist",
+  "heroId": 33,
+  "category": "Basic"
+ },
+ "1333": {
+  "name": "Super Adventurer",
+  "heroId": 33,
+  "category": "Elite"
+ },
+ "1334": {
+  "name": "S.A.B.E.R. Enforcer",
+  "heroId": 33,
+  "category": "Epic"
+ },
+ "1335": {
+  "name": "Deep Sea Rescuer",
+  "heroId": 33,
+  "category": "Starlight"
+ },
+ "1336": {
+  "name": "Zombie Bambino",
+  "heroId": 33,
+  "category": "Season"
+ },
+ "1337": {
+  "name": "Master Yoda",
+  "heroId": 33,
+  "category": "Star Wars"
+ },
+ "1338": {
+  "name": "Straw Doll",
+  "heroId": 33,
+  "category": "Special"
+ },
+ "1339": {
+  "name": "Yokai Warlock",
+  "heroId": 33,
+  "category": "Collector"
+ },
+ "1341": {
+  "name": "Moon Elf King",
+  "heroId": 34,
+  "category": "Basic"
+ },
+ "1342": {
+  "name": "Holy Priest",
+  "heroId": 34,
+  "category": "Basic"
+ },
+ "1343": {
+  "name": "Galaxy Dominator",
+  "heroId": 34,
+  "category": "Luckybox"
+ },
+ "1344": {
+  "name": "White Crane",
+  "heroId": 34,
+  "category": "Season"
+ },
+ "1345": {
+  "name": "Crow Bishop",
+  "heroId": 34,
+  "category": "Special"
+ },
+ "1346": {
+  "name": "Rattan Dragon",
+  "heroId": 34,
+  "category": "Epic"
+ },
+ "1347": {
+  "name": "Blacklist International",
+  "heroId": 34,
+  "category": "Champion"
+ },
+ "1348": {
+  "name": "Arcane Magistrate",
+  "heroId": 34,
+  "category": "Special"
+ },
+ "1349": {
+  "name": "SPARKLE Estes",
+  "heroId": 34,
+  "category": "Atomic"
+ },
+ "1351": {
+  "name": "Power of Megalith",
+  "heroId": 35,
+  "category": "Basic"
+ },
+ "1352": {
+  "name": "Power of Wildness",
+  "heroId": 35,
+  "category": "Basic"
+ },
+ "1353": {
+  "name": "Flower of the Wastes",
+  "heroId": 35,
+  "category": "Season"
+ },
+ "1354": {
+  "name": "Sacred Guard",
+  "heroId": 35,
+  "category": "Elite"
+ },
+ "1355": {
+  "name": "Aries",
+  "heroId": 35,
+  "category": "Zodiac"
+ },
+ "1356": {
+  "name": "Bass Craze",
+  "heroId": 35,
+  "category": "Special"
+ },
+ "1357": {
+  "name": "Guardian Battalion",
+  "heroId": 35,
+  "category": "Starlight"
+ },
+ "1358": {
+  "name": "Hilda's New Skin",
+  "heroId": 35,
+  "category": "Epic"
+ },
+ "1361": {
+  "name": "Maiden of the Glacier",
+  "heroId": 36,
+  "category": "Basic"
+ },
+ "1362": {
+  "name": "Nature's Throne",
+  "heroId": 36,
+  "category": "Basic"
+ },
+ "1363": {
+  "name": "Heartbreak Empress",
+  "heroId": 36,
+  "category": "Starlight"
+ },
+ "1364": {
+  "name": "Foxy Lady",
+  "heroId": 36,
+  "category": "Lunar Fest"
+ },
+ "1365": {
+  "name": "Aquarius",
+  "heroId": 36,
+  "category": "Zodiac"
+ },
+ "1366": {
+  "name": "Kula Diamond",
+  "heroId": 36,
+  "category": "KOF"
+ },
+ "1367": {
+  "name": "Veil of the Celestials",
+  "heroId": 36,
+  "category": "Collector"
+ },
+ "1368": {
+  "name": "Candle's Vigil",
+  "heroId": 36,
+  "category": "Epic"
+ },
+ "1369": {
+  "name": "Emerald Luminary",
+  "heroId": 36,
+  "category": "Elite"
+ },
+ "1371": {
+  "name": "Courageous Blade",
+  "heroId": 37,
+  "category": "Basic"
+ },
+ "1372": {
+  "name": "Ancestral Blade",
+  "heroId": 37,
+  "category": "Basic"
+ },
+ "1373": {
+  "name": "Imperial Champion",
+  "heroId": 37,
+  "category": "Elite"
+ },
+ "1374": {
+  "name": "Vulcan",
+  "heroId": 37,
+  "category": "Special"
+ },
+ "1375": {
+  "name": "Special Force",
+  "heroId": 37,
+  "category": "Starlight"
+ },
+ "1376": {
+  "name": "Son of the Wild",
+  "heroId": 37,
+  "category": "Season"
+ },
+ "1377": {
+  "name": "Adlaw's Chosen",
+  "heroId": 37,
+  "category": "Collector"
+ },
+ "1378": {
+  "name": "Crystalfang Warchief",
+  "heroId": 37,
+  "category": "Special"
+ },
+ "1379": {
+  "name": "Aurora Gaming PH",
+  "heroId": 37,
+  "category": "Champion"
+ },
+ "1381": {
+  "name": "Shimmer of Hope",
+  "heroId": 38,
+  "category": "Basic"
+ },
+ "1382": {
+  "name": "Lucent Beacon",
+  "heroId": 38,
+  "category": "Basic"
+ },
+ "1383": {
+  "name": "Sanguine Rose",
+  "heroId": 38,
+  "category": "Epic"
+ },
+ "1384": {
+  "name": "Cursed Shackle",
+  "heroId": 38,
+  "category": "Season"
+ },
+ "1385": {
+  "name": "Circus Magician",
+  "heroId": 38,
+  "category": "Starlight"
+ },
+ "1386": {
+  "name": "The Sun Empress",
+  "heroId": 38,
+  "category": "Collector"
+ },
+ "1387": {
+  "name": "Twisted Fairytale",
+  "heroId": 38,
+  "category": "Epic"
+ },
+ "1388": {
+  "name": "Twilight Star",
+  "heroId": 38,
+  "category": "Aspirants"
+ },
+ "1389": {
+  "name": "Super Processor",
+  "heroId": 38,
+  "category": "Special"
+ },
+ "1391": {
+  "name": "Dire Wolf Hunter",
+  "heroId": 39,
+  "category": "Basic"
+ },
+ "1392": {
+  "name": "Dark Gent",
+  "heroId": 39,
+  "category": "Basic"
+ },
+ "1393": {
+  "name": "Dr Beast",
+  "heroId": 39,
+  "category": "Luckybox"
+ },
+ "1394": {
+  "name": "Anubis",
+  "heroId": 39,
+  "category": "Starlight"
+ },
+ "1395": {
+  "name": "Phantom Hunter",
+  "heroId": 39,
+  "category": "Epic"
+ },
+ "1396": {
+  "name": "Cyborg Werewolf",
+  "heroId": 39,
+  "category": "Epic"
+ },
+ "1397": {
+  "name": "Phantom Ranger",
+  "heroId": 39,
+  "category": "M Series"
+ },
+ "1398": {
+  "name": "Fiend Haunter",
+  "heroId": 39,
+  "category": "Abyss"
+ },
+ "1399": {
+  "name": "Grimlock",
+  "heroId": 39,
+  "category": "Transformers"
+ },
+ "1401": {
+  "name": "Lost Star",
+  "heroId": 40,
+  "category": "Basic"
+ },
+ "1402": {
+  "name": "Rising Star",
+  "heroId": 40,
+  "category": "Basic"
+ },
+ "1403": {
+  "name": "Bladed Mantis",
+  "heroId": 40,
+  "category": "Elite"
+ },
+ "1404": {
+  "name": "Dragon Queen",
+  "heroId": 40,
+  "category": "Starlight"
+ },
+ "1405": {
+  "name": "Jester",
+  "heroId": 40,
+  "category": "Special"
+ },
+ "1406": {
+  "name": "Hawkwatch",
+  "heroId": 40,
+  "category": "Luckybox"
+ },
+ "1407": {
+  "name": "Gill-girl",
+  "heroId": 40,
+  "category": "Epic"
+ },
+ "1408": {
+  "name": "Neon Lightwheel",
+  "heroId": 40,
+  "category": "Epic"
+ },
+ "1409": {
+  "name": "Wheel of Justice",
+  "heroId": 40,
+  "category": "Elite"
+ },
+ "1411": {
+  "name": "Mighty Legend",
+  "heroId": 41,
+  "category": "Basic"
+ },
+ "1412": {
+  "name": "Mighty Guardian",
+  "heroId": 41,
+  "category": "Basic"
+ },
+ "1413": {
+  "name": "Arhat King",
+  "heroId": 41,
+  "category": "Elite"
+ },
+ "1414": {
+  "name": "Sentinel",
+  "heroId": 41,
+  "category": "Luckybox"
+ },
+ "1415": {
+  "name": "Spark",
+  "heroId": 41,
+  "category": "Elite"
+ },
+ "1416": {
+  "name": "Hip-hop Boxer",
+  "heroId": 41,
+  "category": "Elite"
+ },
+ "1417": {
+  "name": "Tide Preserver",
+  "heroId": 41,
+  "category": "Epic"
+ },
+ "1418": {
+  "name": "Nutcracker Monarch",
+  "heroId": 41,
+  "category": "Starlight"
+ },
+ "1419": {
+  "name": "Solar Spark",
+  "heroId": 41,
+  "category": "Special"
+ },
+ "1421": {
+  "name": "Mage Genius",
+  "heroId": 42,
+  "category": "Basic"
+ },
+ "1422": {
+  "name": "Naughty Joker",
+  "heroId": 42,
+  "category": "Basic"
+ },
+ "1423": {
+  "name": "Royal Magister",
+  "heroId": 42,
+  "category": "Starlight"
+ },
+ "1424": {
+  "name": "Referee",
+  "heroId": 42,
+  "category": "Special"
+ },
+ "1425": {
+  "name": "Great Inventor",
+  "heroId": 42,
+  "category": "Epic"
+ },
+ "1426": {
+  "name": "V.E.N.O.M. Octopus",
+  "heroId": 42,
+  "category": "Epic"
+ },
+ "1427": {
+  "name": "Dream Caster",
+  "heroId": 42,
+  "category": "Collector"
+ },
+ "1428": {
+  "name": "Pulsar Prodigy",
+  "heroId": 42,
+  "category": "Special"
+ },
+ "1429": {
+  "name": "Star Magician",
+  "heroId": 42,
+  "category": "Elite"
+ },
+ "1431": {
+  "name": "Jungle Heart",
+  "heroId": 43,
+  "category": "Basic"
+ },
+ "1432": {
+  "name": "Silver Cyclone",
+  "heroId": 43,
+  "category": "Basic"
+ },
+ "1433": {
+  "name": "Hellfire",
+  "heroId": 43,
+  "category": "Epic"
+ },
+ "1434": {
+  "name": "Nightarrow",
+  "heroId": 43,
+  "category": "Starlight"
+ },
+ "1435": {
+  "name": "Sagittarius",
+  "heroId": 43,
+  "category": "Zodiac"
+ },
+ "1436": {
+  "name": "Astral Wanderer",
+  "heroId": 43,
+  "category": "Luckybox"
+ },
+ "1437": {
+  "name": "Monster SP Rider",
+  "heroId": 43,
+  "category": "Ducati"
+ },
+ "1438": {
+  "name": "Checkered Knight",
+  "heroId": 43,
+  "category": "Starlight"
+ },
+ "1439": {
+  "name": "Nether Hunter",
+  "heroId": 43,
+  "category": "Collector"
+ },
+ "1441": {
+  "name": "Fortress Titan",
+  "heroId": 44,
+  "category": "Basic"
+ },
+ "1442": {
+  "name": "Grave Guardian",
+  "heroId": 44,
+  "category": "Basic"
+ },
+ "1443": {
+  "name": "Castle Guard",
+  "heroId": 44,
+  "category": "Elite"
+ },
+ "1444": {
+  "name": "V.E.N.O.M. Monitor Lizard",
+  "heroId": 44,
+  "category": "Epic"
+ },
+ "1445": {
+  "name": "Iceland Golem",
+  "heroId": 44,
+  "category": "Starlight"
+ },
+ "1446": {
+  "name": "Codename: Rhino",
+  "heroId": 44,
+  "category": "Epic"
+ },
+ "1447": {
+  "name": "Ancient Totem",
+  "heroId": 44,
+  "category": "Season"
+ },
+ "1448": {
+  "name": "Wasteland Psycho",
+  "heroId": 44,
+  "category": "Special"
+ },
+ "1449": {
+  "name": "Doomspire Titan",
+  "heroId": 44,
+  "category": "Special"
+ },
+ "1451": {
+  "name": "Dark Angel",
+  "heroId": 45,
+  "category": "Basic"
+ },
+ "1452": {
+  "name": "Light of Dawn",
+  "heroId": 45,
+  "category": "Basic"
+ },
+ "1453": {
+  "name": "Dark Draconic",
+  "heroId": 45,
+  "category": "Starlight"
+ },
+ "1454": {
+  "name": "Catastrophe",
+  "heroId": 45,
+  "category": "Elite"
+ },
+ "1455": {
+  "name": "Not Available",
+  "heroId": 45,
+  "category": "Epic"
+ },
+ "1456": {
+  "name": "Darth Vader",
+  "heroId": 45,
+  "category": "Star Wars"
+ },
+ "1457": {
+  "name": "Winged Nightmare",
+  "heroId": 45,
+  "category": "Season"
+ },
+ "1458": {
+  "name": "Reserved String",
+  "heroId": 45,
+  "category": "Season"
+ },
+ "1459": {
+  "name": "Raiden Maru",
+  "heroId": 45,
+  "category": "Collector"
+ },
+ "1461": {
+  "name": "Swan Princess",
+  "heroId": 46,
+  "category": "Basic"
+ },
+ "1462": {
+  "name": "Black Swan",
+  "heroId": 46,
+  "category": "Basic"
+ },
+ "1463": {
+  "name": "Christmas Carnival",
+  "heroId": 46,
+  "category": "Christmas"
+ },
+ "1464": {
+  "name": "Mermaid Princess",
+  "heroId": 46,
+  "category": "Luckybox"
+ },
+ "1465": {
+  "name": "Butterfly Goddess",
+  "heroId": 46,
+  "category": "Special"
+ },
+ "1466": {
+  "name": "Virgo",
+  "heroId": 46,
+  "category": "Zodiac"
+ },
+ "1467": {
+  "name": "Auspicious Charm",
+  "heroId": 46,
+  "category": "Lunar Fest"
+ },
+ "1468": {
+  "name": "Sage of the Currents",
+  "heroId": 46,
+  "category": "Mistbenders"
+ },
+ "1469": {
+  "name": "Wisdom of the Stars",
+  "heroId": 46,
+  "category": "Starlight"
+ },
+ "1471": {
+  "name": "Blade of Roses",
+  "heroId": 47,
+  "category": "Basic"
+ },
+ "1472": {
+  "name": "Masked Knight",
+  "heroId": 47,
+  "category": "Basic"
+ },
+ "1473": {
+  "name": "Christmas Carnival",
+  "heroId": 47,
+  "category": "Christmas"
+ },
+ "1474": {
+  "name": "Royal Matador",
+  "heroId": 47,
+  "category": "Luckybox"
+ },
+ "1475": {
+  "name": "Dark Earl",
+  "heroId": 47,
+  "category": "Starlight"
+ },
+ "1476": {
+  "name": "Pisces",
+  "heroId": 47,
+  "category": "Zodiac"
+ },
+ "1477": {
+  "name": "Floral Knight",
+  "heroId": 47,
+  "category": "Epic"
+ },
+ "1478": {
+  "name": "Swordmaster",
+  "heroId": 47,
+  "category": "M Series"
+ },
+ "1479": {
+  "name": "Bren Esports",
+  "heroId": 47,
+  "category": "Champion"
+ },
+ "1481": {
+  "name": "Timekeeper",
+  "heroId": 48,
+  "category": "Basic"
+ },
+ "1482": {
+  "name": "Pigeoneer",
+  "heroId": 48,
+  "category": "Basic"
+ },
+ "1483": {
+  "name": "Constellation",
+  "heroId": 48,
+  "category": "Special"
+ },
+ "1484": {
+  "name": "Circus Clown",
+  "heroId": 48,
+  "category": "Elite"
+ },
+ "1485": {
+  "name": "Fairytaler",
+  "heroId": 48,
+  "category": "Epic"
+ },
+ "1486": {
+  "name": "Underwood Steward",
+  "heroId": 48,
+  "category": "Season"
+ },
+ "1487": {
+  "name": "Owlet Shrinekeeper",
+  "heroId": 48,
+  "category": "Epic"
+ },
+ "1491": {
+  "name": "Grand Warden",
+  "heroId": 49,
+  "category": "Basic"
+ },
+ "1492": {
+  "name": "Abyssal Shaman",
+  "heroId": 49,
+  "category": "Elite"
+ },
+ "1493": {
+  "name": "Phantom Seer",
+  "heroId": 49,
+  "category": "Special"
+ },
+ "1494": {
+  "name": "Jungle Watcher",
+  "heroId": 49,
+  "category": "Season"
+ },
+ "1495": {
+  "name": "Iron Steed",
+  "heroId": 49,
+  "category": "Epic"
+ },
+ "1496": {
+  "name": "Bloodhoof Marauder",
+  "heroId": 49,
+  "category": "Elite"
+ },
+ "1497": {
+  "name": "Reserved String",
+  "heroId": 49,
+  "category": "Basic"
+ },
+ "1498": {
+  "name": "Lord of the Tundra",
+  "heroId": 49,
+  "category": "Abyss"
+ },
+ "1501": {
+  "name": "The King of Swarms",
+  "heroId": 50,
+  "category": "Basic"
+ },
+ "1502": {
+  "name": "Crystallized Predator",
+  "heroId": 50,
+  "category": "Basic"
+ },
+ "1503": {
+  "name": "Bone Flamen",
+  "heroId": 50,
+  "category": "Luckybox"
+ },
+ "1504": {
+  "name": "Cancer",
+  "heroId": 50,
+  "category": "Zodiac"
+ },
+ "1505": {
+  "name": "Extraterrestrial",
+  "heroId": 50,
+  "category": "Special"
+ },
+ "1506": {
+  "name": "Death's Shadow",
+  "heroId": 50,
+  "category": "Starlight"
+ },
+ "1507": {
+  "name": "Reserved String",
+  "heroId": 50,
+  "category": "Epic"
+ },
+ "1508": {
+  "name": "Icespawn Scourge",
+  "heroId": 50,
+  "category": "Season"
+ },
+ "1511": {
+  "name": "Shadowbringer",
+  "heroId": 51,
+  "category": "Basic"
+ },
+ "1512": {
+  "name": "Exoracial Executer",
+  "heroId": 51,
+  "category": "Basic"
+ },
+ "1513": {
+  "name": "Ice Scythe",
+  "heroId": 51,
+  "category": "Elite"
+ },
+ "1514": {
+  "name": "Evolved Predator",
+  "heroId": 51,
+  "category": "Special"
+ },
+ "1515": {
+  "name": "Scorpio",
+  "heroId": 51,
+  "category": "Zodiac"
+ },
+ "1516": {
+  "name": "Dream Prowler",
+  "heroId": 51,
+  "category": "Starlight"
+ },
+ "1517": {
+  "name": "Cyber Infiltrator",
+  "heroId": 51,
+  "category": "Epic"
+ },
+ "1518": {
+  "name": "Kaiju of the Deep",
+  "heroId": 51,
+  "category": "Collector"
+ },
+ "1521": {
+  "name": "Wings of Vengeance",
+  "heroId": 52,
+  "category": "Basic"
+ },
+ "1522": {
+  "name": "Wings of Heaven",
+  "heroId": 52,
+  "category": "Basic"
+ },
+ "1523": {
+  "name": "Peafowl's Dance",
+  "heroId": 52,
+  "category": "Elite"
+ },
+ "1524": {
+  "name": "Indigo Aviatrix",
+  "heroId": 52,
+  "category": "Basic"
+ },
+ "1525": {
+  "name": "Enchanting Witch",
+  "heroId": 52,
+  "category": "Season"
+ },
+ "1526": {
+  "name": "Empress Phoenix",
+  "heroId": 52,
+  "category": "Collector"
+ },
+ "1527": {
+  "name": "Samba Muse",
+  "heroId": 52,
+  "category": "Special"
+ },
+ "1528": {
+  "name": "Peony Bloom",
+  "heroId": 52,
+  "category": "Starlight"
+ },
+ "1529": {
+  "name": "Hierophant",
+  "heroId": 52,
+  "category": "Epic"
+ },
+ "1531": {
+  "name": "Deadly Sniper",
+  "heroId": 53,
+  "category": "Basic"
+ },
+ "1532": {
+  "name": "Royal Musketeer",
+  "heroId": 53,
+  "category": "Basic"
+ },
+ "1533": {
+  "name": "General Rosa",
+  "heroId": 53,
+  "category": "Elite"
+ },
+ "1534": {
+  "name": "Cheergunner",
+  "heroId": 53,
+  "category": "Special"
+ },
+ "1535": {
+  "name": "Stellaris Ghost",
+  "heroId": 53,
+  "category": "Luckybox"
+ },
+ "1536": {
+  "name": "Dangerous Love",
+  "heroId": 53,
+  "category": "Special"
+ },
+ "1537": {
+  "name": "Angelic Agent",
+  "heroId": 53,
+  "category": "Legend"
+ },
+ "1538": {
+  "name": "Lethal Lady",
+  "heroId": 53,
+  "category": "Starlight"
+ },
+ "1539": {
+  "name": "Falcon Mistress",
+  "heroId": 53,
+  "category": "Collector"
+ },
+ "1541": {
+  "name": "Steel Sweetheart",
+  "heroId": 54,
+  "category": "Basic"
+ },
+ "1542": {
+  "name": "Girl Scout",
+  "heroId": 54,
+  "category": "Basic"
+ },
+ "1543": {
+  "name": "Space Explorer",
+  "heroId": 54,
+  "category": "Special"
+ },
+ "1544": {
+  "name": "Foo Quarterback",
+  "heroId": 54,
+  "category": "Elite"
+ },
+ "1545": {
+  "name": "The Nutcracker",
+  "heroId": 54,
+  "category": "Special"
+ },
+ "1546": {
+  "name": "Samurai Mech",
+  "heroId": 54,
+  "category": "Collector"
+ },
+ "1547": {
+  "name": "Candy Bear",
+  "heroId": 54,
+  "category": "Starlight"
+ },
+ "1548": {
+  "name": "Cyber Ranger",
+  "heroId": 54,
+  "category": "MPL"
+ },
+ "1549": {
+  "name": "Victory Loader",
+  "heroId": 54,
+  "category": "Season"
+ },
+ "1551": {
+  "name": "Bunnylove",
+  "heroId": 55,
+  "category": "Basic"
+ },
+ "1552": {
+  "name": "Dove & Love",
+  "heroId": 55,
+  "category": "Basic"
+ },
+ "1553": {
+  "name": "Shanghai Maiden",
+  "heroId": 55,
+  "category": "Starlight"
+ },
+ "1554": {
+  "name": "V.E.N.O.M. Vespid",
+  "heroId": 55,
+  "category": "Epic"
+ },
+ "1555": {
+  "name": "Scream Doll",
+  "heroId": 55,
+  "category": "Special"
+ },
+ "1556": {
+  "name": "Summer Vibes",
+  "heroId": 55,
+  "category": "Summer"
+ },
+ "1557": {
+  "name": "Floral Elf",
+  "heroId": 55,
+  "category": "Collector"
+ },
+ "1558": {
+  "name": "Heartstring",
+  "heroId": 55,
+  "category": "Sanrio"
+ },
+ "1559": {
+  "name": "Cyber Cherubin",
+  "heroId": 55,
+  "category": "Aspirants"
+ },
+ "1561": {
+  "name": "Holy Blade",
+  "heroId": 56,
+  "category": "Basic"
+ },
+ "1562": {
+  "name": "Moonlight Sonata",
+  "heroId": 56,
+  "category": "Basic"
+ },
+ "1563": {
+  "name": "Hairstylist",
+  "heroId": 56,
+  "category": "Elite"
+ },
+ "1564": {
+  "name": "Cyber Ops",
+  "heroId": 56,
+  "category": "Starlight"
+ },
+ "1565": {
+  "name": "Dangerous Liaison",
+  "heroId": 56,
+  "category": "Special"
+ },
+ "1566": {
+  "name": "V.E.N.O.M. Emperor Scorpion",
+  "heroId": 56,
+  "category": "Epic"
+ },
+ "1567": {
+  "name": "K'",
+  "heroId": 56,
+  "category": "KOF"
+ },
+ "1568": {
+  "name": "Cosmic Gleam",
+  "heroId": 56,
+  "category": "Legend"
+ },
+ "1569": {
+  "name": "Night Owl",
+  "heroId": 56,
+  "category": "Collector"
+ },
+ "1571": {
+  "name": "Son of Flames",
+  "heroId": 57,
+  "category": "Basic"
+ },
+ "1572": {
+  "name": "Pale Flame",
+  "heroId": 57,
+  "category": "Basic"
+ },
+ "1573": {
+  "name": "Shikigami Summoner",
+  "heroId": 57,
+  "category": "Special"
+ },
+ "1574": {
+  "name": "Dictator",
+  "heroId": 57,
+  "category": "Starlight"
+ },
+ "1575": {
+  "name": "Draconic Flame",
+  "heroId": 57,
+  "category": "Epic"
+ },
+ "1576": {
+  "name": "Demonlord",
+  "heroId": 57,
+  "category": "Collector"
+ },
+ "1577": {
+  "name": "Infernal Blaze",
+  "heroId": 57,
+  "category": "Legend"
+ },
+ "1578": {
+  "name": "Phoenix Ikki",
+  "heroId": 57,
+  "category": "Saint Seiya"
+ },
+ "1579": {
+  "name": "Leo Ikki",
+  "heroId": 57,
+  "category": "Saint Seiya"
+ },
+ "1581": {
+  "name": "Asura King",
+  "heroId": 58,
+  "category": "Basic"
+ },
+ "1582": {
+  "name": "Tyrant",
+  "heroId": 58,
+  "category": "Basic"
+ },
+ "1583": {
+  "name": "Searing Maw",
+  "heroId": 58,
+  "category": "Starlight"
+ },
+ "1584": {
+  "name": "God of War",
+  "heroId": 58,
+  "category": "Luckybox"
+ },
+ "1585": {
+  "name": "Capricorn",
+  "heroId": 58,
+  "category": "Zodiac"
+ },
+ "1586": {
+  "name": "Deathrock",
+  "heroId": 58,
+  "category": "Special"
+ },
+ "1587": {
+  "name": "Levi",
+  "heroId": 58,
+  "category": "Attack on Titan"
+ },
+ "1588": {
+  "name": "Darkwater Terror",
+  "heroId": 58,
+  "category": "Starlight"
+ },
+ "1589": {
+  "name": "Warlord King",
+  "heroId": 58,
+  "category": "Elite"
+ },
+ "1591": {
+  "name": "Aethereal Defender",
+  "heroId": 59,
+  "category": "Basic"
+ },
+ "1592": {
+  "name": "Ancient Soul",
+  "heroId": 59,
+  "category": "Basic"
+ },
+ "1593": {
+  "name": "Mech Protector",
+  "heroId": 59,
+  "category": "Special"
+ },
+ "1594": {
+  "name": "Video-Game Dominator",
+  "heroId": 59,
+  "category": "Luckybox"
+ },
+ "1595": {
+  "name": "Pinball Machine",
+  "heroId": 59,
+  "category": "Special"
+ },
+ "1596": {
+  "name": "Celestial Bastion",
+  "heroId": 59,
+  "category": "Epic"
+ },
+ "1597": {
+  "name": "Earthen Relic",
+  "heroId": 59,
+  "category": "Season"
+ },
+ "1601": {
+  "name": "Scarlet Flower",
+  "heroId": 60,
+  "category": "Basic"
+ },
+ "1602": {
+  "name": "Resplendent Iris",
+  "heroId": 60,
+  "category": "Basic"
+ },
+ "1603": {
+  "name": "Viper",
+  "heroId": 60,
+  "category": "Elite"
+ },
+ "1604": {
+  "name": "V.E.N.O.M. Nephila",
+  "heroId": 60,
+  "category": "Epic"
+ },
+ "1605": {
+  "name": "Fiery Moth",
+  "heroId": 60,
+  "category": "Starlight"
+ },
+ "1606": {
+  "name": "Rakshesha",
+  "heroId": 60,
+  "category": "Luckybox"
+ },
+ "1607": {
+  "name": "Field Op",
+  "heroId": 60,
+  "category": "Special"
+ },
+ "1608": {
+  "name": "Riverland Phoenix",
+  "heroId": 60,
+  "category": "Collector"
+ },
+ "1609": {
+  "name": "Moonlit Ninja",
+  "heroId": 60,
+  "category": "Epic"
+ },
+ "1611": {
+  "name": "Moon Palace Immortal",
+  "heroId": 61,
+  "category": "Basic"
+ },
+ "1612": {
+  "name": "Moonstruck",
+  "heroId": 61,
+  "category": "Basic"
+ },
+ "1613": {
+  "name": "Crimson Moon",
+  "heroId": 61,
+  "category": "Elite"
+ },
+ "1614": {
+  "name": "Floral Elfo",
+  "heroId": 61,
+  "category": "Special"
+ },
+ "1615": {
+  "name": "Lunar Magic",
+  "heroId": 61,
+  "category": "Luckybox"
+ },
+ "1616": {
+  "name": "Strawberry Parfait",
+  "heroId": 61,
+  "category": "Starlight"
+ },
+ "1617": {
+  "name": "Vine Cradle",
+  "heroId": 61,
+  "category": "Epic"
+ },
+ "1618": {
+  "name": "Moon Artist",
+  "heroId": 61,
+  "category": "Sanrio"
+ },
+ "1619": {
+  "name": "New Moon",
+  "heroId": 61,
+  "category": "Lunar Fest"
+ },
+ "1621": {
+  "name": "Nazar King",
+  "heroId": 62,
+  "category": "Basic"
+ },
+ "1622": {
+  "name": "Commandment",
+  "heroId": 62,
+  "category": "Basic"
+ },
+ "1623": {
+  "name": "Kaminari",
+  "heroId": 62,
+  "category": "Starlight"
+ },
+ "1624": {
+  "name": "Horror Whiplash",
+  "heroId": 62,
+  "category": "Elite"
+ },
+ "1625": {
+  "name": "Skyblocker",
+  "heroId": 62,
+  "category": "Luckybox"
+ },
+ "1626": {
+  "name": "Crow Magician",
+  "heroId": 62,
+  "category": "Season"
+ },
+ "1627": {
+  "name": "Inferno Taskmaster",
+  "heroId": 62,
+  "category": "Epic"
+ },
+ "1631": {
+  "name": "Abyssal Witch",
+  "heroId": 63,
+  "category": "Basic"
+ },
+ "1632": {
+  "name": "Wasp Queen",
+  "heroId": 63,
+  "category": "Basic"
+ },
+ "1633": {
+  "name": "Virus",
+  "heroId": 63,
+  "category": "Epic"
+ },
+ "1634": {
+  "name": "Gemini - Shadow",
+  "heroId": 63,
+  "category": "Zodiac"
+ },
+ "1635": {
+  "name": "Double Identity",
+  "heroId": 63,
+  "category": "Starlight"
+ },
+ "1636": {
+  "name": "Thunder Flash",
+  "heroId": 63,
+  "category": "Luckybox"
+ },
+ "1637": {
+  "name": "Gothic Curse",
+  "heroId": 63,
+  "category": "Elite"
+ },
+ "1638": {
+  "name": "S.T.U.N. Selena",
+  "heroId": 63,
+  "category": "S.T.U.N."
+ },
+ "1639": {
+  "name": "Lady Vengeance",
+  "heroId": 63,
+  "category": "M Series"
+ },
+ "1641": {
+  "name": "Soul Contractor",
+  "heroId": 64,
+  "category": "Basic"
+ },
+ "1642": {
+  "name": "Red Mantle",
+  "heroId": 64,
+  "category": "Basic"
+ },
+ "1643": {
+  "name": "Death",
+  "heroId": 64,
+  "category": "Elite"
+ },
+ "1644": {
+  "name": "The Insentient",
+  "heroId": 64,
+  "category": "Starlight"
+ },
+ "1645": {
+  "name": "King of Supremacy",
+  "heroId": 64,
+  "category": "M Series"
+ },
+ "1646": {
+  "name": "Blazing Force",
+  "heroId": 64,
+  "category": "Epic"
+ },
+ "1647": {
+  "name": "Realm Watcher",
+  "heroId": 64,
+  "category": "Collector"
+ },
+ "1648": {
+  "name": "Starscream",
+  "heroId": 64,
+  "category": "Transformers"
+ },
+ "1649": {
+  "name": "Mistbender Aldous",
+  "heroId": 64,
+  "category": "Mistbenders"
+ },
+ "1651": {
+  "name": "Master Thief",
+  "heroId": 65,
+  "category": "Basic"
+ },
+ "1652": {
+  "name": "Golden Bullet",
+  "heroId": 65,
+  "category": "Basic"
+ },
+ "1653": {
+  "name": "Plunderous Pirate",
+  "heroId": 65,
+  "category": "Starlight"
+ },
+ "1654": {
+  "name": "Mecha Dragon",
+  "heroId": 65,
+  "category": "Luckybox"
+ },
+ "1655": {
+  "name": "Summer Chill",
+  "heroId": 65,
+  "category": "Summer"
+ },
+ "1656": {
+  "name": "Christmas Carnival",
+  "heroId": 65,
+  "category": "Christmas"
+ },
+ "1657": {
+  "name": "Earth's Mightiest",
+  "heroId": 65,
+  "category": "Special"
+ },
+ "1658": {
+  "name": "Blazing Trace",
+  "heroId": 65,
+  "category": "Epic"
+ },
+ "1659": {
+  "name": "Bad Bro",
+  "heroId": 65,
+  "category": "Sanrio"
+ },
+ "1661": {
+  "name": "Windtalker",
+  "heroId": 66,
+  "category": "Basic"
+ },
+ "1662": {
+  "name": "Cerulean Winds",
+  "heroId": 66,
+  "category": "Basic"
+ },
+ "1663": {
+  "name": "Blizzard Storm",
+  "heroId": 66,
+  "category": "M Series"
+ },
+ "1664": {
+  "name": "Kannagi",
+  "heroId": 66,
+  "category": "Elite"
+ },
+ "1665": {
+  "name": "Soaring Devata",
+  "heroId": 66,
+  "category": "Starlight"
+ },
+ "1666": {
+  "name": "Supernal Tempest",
+  "heroId": 66,
+  "category": "Collector"
+ },
+ "1667": {
+  "name": "Keeper of the Winds",
+  "heroId": 66,
+  "category": "Epic"
+ },
+ "1668": {
+  "name": "Concerto of Light",
+  "heroId": 66,
+  "category": "Epic"
+ },
+ "1669": {
+  "name": "Gaara",
+  "heroId": 66,
+  "category": "Naruto"
+ },
+ "1671": {
+  "name": "Sworn Sword",
+  "heroId": 67,
+  "category": "Basic"
+ },
+ "1672": {
+  "name": "Hell Knight",
+  "heroId": 67,
+  "category": "Basic"
+ },
+ "1673": {
+  "name": "Frostborn Paladin",
+  "heroId": 67,
+  "category": "Starlight"
+ },
+ "1674": {
+  "name": "Triumph - Eagle",
+  "heroId": 67,
+  "category": "Special"
+ },
+ "1675": {
+  "name": "Inferno Soul",
+  "heroId": 67,
+  "category": "Luckybox"
+ },
+ "1676": {
+  "name": "Jack-o'-lantern",
+  "heroId": 67,
+  "category": "Special"
+ },
+ "1677": {
+  "name": "Shadow Knight",
+  "heroId": 67,
+  "category": "M Series"
+ },
+ "1678": {
+  "name": "Diavel V4 Rider",
+  "heroId": 67,
+  "category": "Ducati"
+ },
+ "1679": {
+  "name": "Nightmare Count",
+  "heroId": 67,
+  "category": "Epic"
+ },
+ "1681": {
+  "name": "Twilight Goddess",
+  "heroId": 68,
+  "category": "Basic"
+ },
+ "1682": {
+  "name": "Bloody Mary",
+  "heroId": 68,
+  "category": "Basic"
+ },
+ "1683": {
+  "name": "Cosmic Harmony",
+  "heroId": 68,
+  "category": "Elite"
+ },
+ "1684": {
+  "name": "Ash Blossom",
+  "heroId": 68,
+  "category": "Starlight"
+ },
+ "1685": {
+  "name": "Libra",
+  "heroId": 68,
+  "category": "Zodiac"
+ },
+ "1686": {
+  "name": "Butterfly Seraphim",
+  "heroId": 68,
+  "category": "Luckybox"
+ },
+ "1687": {
+  "name": "Eyes of Eternity",
+  "heroId": 68,
+  "category": "Epic"
+ },
+ "1688": {
+  "name": "Dawn Revelation",
+  "heroId": 68,
+  "category": "Epic"
+ },
+ "1689": {
+  "name": "Divine Goddess",
+  "heroId": 68,
+  "category": "Legend"
+ },
+ "1691": {
+  "name": "Akuma Ninja",
+  "heroId": 69,
+  "category": "Basic"
+ },
+ "1692": {
+  "name": "The Pale Phantom",
+  "heroId": 69,
+  "category": "Basic"
+ },
+ "1693": {
+  "name": "Undead King",
+  "heroId": 69,
+  "category": "Elite"
+ },
+ "1694": {
+  "name": "Insidious Tutor",
+  "heroId": 69,
+  "category": "Special"
+ },
+ "1695": {
+  "name": "Soulfire Netherlord",
+  "heroId": 69,
+  "category": "Collector"
+ },
+ "1696": {
+  "name": "Fangs of Slaughter",
+  "heroId": 69,
+  "category": "Starlight"
+ },
+ "1701": {
+  "name": "Guard of Nature",
+  "heroId": 70,
+  "category": "Basic"
+ },
+ "1702": {
+  "name": "Tiger's Claw",
+  "heroId": 70,
+  "category": "Basic"
+ },
+ "1703": {
+  "name": "Torch Guardian",
+  "heroId": 70,
+  "category": "Elite"
+ },
+ "1704": {
+  "name": "The Deep One",
+  "heroId": 70,
+  "category": "Special"
+ },
+ "1705": {
+  "name": "Emerald Guardian",
+  "heroId": 70,
+  "category": "Special"
+ },
+ "1706": {
+  "name": "Arbiter of Stars",
+  "heroId": 70,
+  "category": "Epic"
+ },
+ "1707": {
+  "name": "Smouldering Fortress",
+  "heroId": 70,
+  "category": "Starlight"
+ },
+ "1708": {
+  "name": "Belerick's New Skin",
+  "heroId": 70,
+  "category": "Special"
+ },
+ "1711": {
+  "name": "Hoverjet Outrider",
+  "heroId": 71,
+  "category": "Basic"
+ },
+ "1712": {
+  "name": "Steam Researcher",
+  "heroId": 71,
+  "category": "Basic"
+ },
+ "1713": {
+  "name": "Bio Frontier",
+  "heroId": 71,
+  "category": "Starlight"
+ },
+ "1714": {
+  "name": "Astrocat",
+  "heroId": 71,
+  "category": "Luckybox"
+ },
+ "1715": {
+  "name": "Charge Leader",
+  "heroId": 71,
+  "category": "Special"
+ },
+ "1716": {
+  "name": "Frost Wing",
+  "heroId": 71,
+  "category": "Epic"
+ },
+ "1717": {
+  "name": "First Order Jet Trooper",
+  "heroId": 71,
+  "category": "Star Wars"
+ },
+ "1718": {
+  "name": "Rising Nova",
+  "heroId": 71,
+  "category": "Special"
+ },
+ "1719": {
+  "name": "High Seas Cadet",
+  "heroId": 71,
+  "category": "Elite"
+ },
+ "1721": {
+  "name": "Lord Lava",
+  "heroId": 72,
+  "category": "Basic"
+ },
+ "1722": {
+  "name": "Lord of Wraith",
+  "heroId": 72,
+  "category": "Basic"
+ },
+ "1723": {
+  "name": "Liquid Fire",
+  "heroId": 72,
+  "category": "Elite"
+ },
+ "1724": {
+  "name": "Abyssal Reaper",
+  "heroId": 72,
+  "category": "Special"
+ },
+ "1725": {
+  "name": "General Kai",
+  "heroId": 72,
+  "category": "Kung Fu Panda"
+ },
+ "1726": {
+  "name": "Sanctified Flame",
+  "heroId": 72,
+  "category": "Starlight"
+ },
+ "1727": {
+  "name": "The Annihilator",
+  "heroId": 72,
+  "category": "Legend"
+ },
+ "1728": {
+  "name": "Reserved String",
+  "heroId": 72,
+  "category": "Epic"
+ },
+ "1731": {
+  "name": "Time Traveler",
+  "heroId": 73,
+  "category": "Basic"
+ },
+ "1732": {
+  "name": "Savannah Cat",
+  "heroId": 73,
+  "category": "Basic"
+ },
+ "1733": {
+  "name": "Stardust",
+  "heroId": 73,
+  "category": "Elite"
+ },
+ "1734": {
+  "name": "Fashion Expert",
+  "heroId": 73,
+  "category": "M-World"
+ },
+ "1735": {
+  "name": "Lightborn - Inspirer",
+  "heroId": 73,
+  "category": "Lightborn"
+ },
+ "1736": {
+  "name": "EVOS Legends",
+  "heroId": 73,
+  "category": "Champion"
+ },
+ "1737": {
+  "name": "Psychic",
+  "heroId": 73,
+  "category": "Collector"
+ },
+ "1738": {
+  "name": "Christmas Carnival",
+  "heroId": 73,
+  "category": "Christmas"
+ },
+ "1739": {
+  "name": "Killua",
+  "heroId": 73,
+  "category": "Hunter x Hunter"
+ },
+ "1741": {
+  "name": "Courageous Warrior",
+  "heroId": 74,
+  "category": "Basic"
+ },
+ "1742": {
+  "name": "King of War",
+  "heroId": 74,
+  "category": "Basic"
+ },
+ "1743": {
+  "name": "Gilded King",
+  "heroId": 74,
+  "category": "Elite"
+ },
+ "1744": {
+  "name": "Tidal Spear",
+  "heroId": 74,
+  "category": "Special"
+ },
+ "1745": {
+  "name": "Crimson Lion",
+  "heroId": 74,
+  "category": "Starlight"
+ },
+ "1746": {
+  "name": "Sol Invictus",
+  "heroId": 74,
+  "category": "Collector"
+ },
+ "1747": {
+  "name": "Symbol of Valor",
+  "heroId": 74,
+  "category": "Season"
+ },
+ "1748": {
+  "name": "Golden Marshal",
+  "heroId": 74,
+  "category": "Elite"
+ },
+ "1751": {
+  "name": "Ocean Goddess",
+  "heroId": 75,
+  "category": "Basic"
+ },
+ "1752": {
+  "name": "Atlantean Princess",
+  "heroId": 75,
+  "category": "Basic"
+ },
+ "1753": {
+  "name": "White Robin",
+  "heroId": 75,
+  "category": "Special"
+ },
+ "1754": {
+  "name": "Anthem of Tides",
+  "heroId": 75,
+  "category": "Elite"
+ },
+ "1755": {
+  "name": "Hydromancer",
+  "heroId": 75,
+  "category": "MPL"
+ },
+ "1756": {
+  "name": "Heart of the Sea",
+  "heroId": 75,
+  "category": "Mistbenders"
+ },
+ "1757": {
+  "name": "Maiden of the Tide",
+  "heroId": 75,
+  "category": "Starlight"
+ },
+ "1758": {
+  "name": "Kadita's New Skin",
+  "heroId": 75,
+  "category": "Epic"
+ },
+ "1761": {
+  "name": "Soul Binder",
+  "heroId": 76,
+  "category": "Basic"
+ },
+ "1762": {
+  "name": "Dark Necro",
+  "heroId": 76,
+  "category": "Basic"
+ },
+ "1763": {
+  "name": "Royal Magus",
+  "heroId": 76,
+  "category": "Elite"
+ },
+ "1764": {
+  "name": "Summer Sparks",
+  "heroId": 76,
+  "category": "Summer"
+ },
+ "1765": {
+  "name": "Infernal Magister",
+  "heroId": 76,
+  "category": "Abyss"
+ },
+ "1766": {
+  "name": "Enigmatic Wayfarer",
+  "heroId": 76,
+  "category": "Season"
+ },
+ "1767": {
+  "name": "Starseer Bishop",
+  "heroId": 76,
+  "category": "Basic"
+ },
+ "1771": {
+  "name": "Tribal Warrior",
+  "heroId": 77,
+  "category": "Basic"
+ },
+ "1772": {
+  "name": "Ironfists",
+  "heroId": 77,
+  "category": "Basic"
+ },
+ "1773": {
+  "name": "Susanoo",
+  "heroId": 77,
+  "category": "Special"
+ },
+ "1774": {
+  "name": "Leo",
+  "heroId": 77,
+  "category": "Zodiac"
+ },
+ "1775": {
+  "name": "Steel Arms",
+  "heroId": 77,
+  "category": "Special"
+ },
+ "1776": {
+  "name": "Fist of Zen",
+  "heroId": 77,
+  "category": "Collector"
+ },
+ "1777": {
+  "name": "Pegasus Seiya",
+  "heroId": 77,
+  "category": "Saint Seiya"
+ },
+ "1778": {
+  "name": "Sagittarius Seiya",
+  "heroId": 77,
+  "category": "Saint Seiya"
+ },
+ "1779": {
+  "name": "Quantum Commando",
+  "heroId": 77,
+  "category": "MPL"
+ },
+ "1781": {
+  "name": "Desert Tyrant",
+  "heroId": 78,
+  "category": "Basic"
+ },
+ "1782": {
+  "name": "Desert Owl",
+  "heroId": 78,
+  "category": "Basic"
+ },
+ "1783": {
+  "name": "Apophis",
+  "heroId": 78,
+  "category": "Elite"
+ },
+ "1784": {
+  "name": "Gentleman Thief",
+  "heroId": 78,
+  "category": "Special"
+ },
+ "1785": {
+  "name": "Volcanic Overlord",
+  "heroId": 78,
+  "category": "Collector"
+ },
+ "1786": {
+  "name": "Dreadful Clown",
+  "heroId": 78,
+  "category": "Starlight"
+ },
+ "1787": {
+  "name": "Iron Hook",
+  "heroId": 78,
+  "category": "Elite"
+ },
+ "1788": {
+  "name": "Cursed Scroll",
+  "heroId": 78,
+  "category": "Epic"
+ },
+ "1789": {
+  "name": "Count of Curses",
+  "heroId": 78,
+  "category": "Season"
+ },
+ "1791": {
+  "name": "Death Chanter",
+  "heroId": 79,
+  "category": "Basic"
+ },
+ "1792": {
+  "name": "Bardic Whisper",
+  "heroId": 79,
+  "category": "Basic"
+ },
+ "1793": {
+  "name": "Doomsday Terminator",
+  "heroId": 79,
+  "category": "Elite"
+ },
+ "1794": {
+  "name": "Biosoldier",
+  "heroId": 79,
+  "category": "Starlight"
+ },
+ "1795": {
+  "name": "Lightborn - Overrider",
+  "heroId": 79,
+  "category": "Lightborn"
+ },
+ "1796": {
+  "name": "Agent Z",
+  "heroId": 79,
+  "category": "Collector"
+ },
+ "1797": {
+  "name": "Starfall Knight",
+  "heroId": 79,
+  "category": "Legend"
+ },
+ "1798": {
+  "name": "Megatron",
+  "heroId": 79,
+  "category": "Transformers"
+ },
+ "1799": {
+  "name": "Hellbringer",
+  "heroId": 79,
+  "category": "Mistbenders"
+ },
+ "1801": {
+  "name": "Ms. Violet",
+  "heroId": 80,
+  "category": "Basic"
+ },
+ "1802": {
+  "name": "Fleur de Bleau",
+  "heroId": 80,
+  "category": "Basic"
+ },
+ "1803": {
+  "name": "Athena Asamiya",
+  "heroId": 80,
+  "category": "KOF"
+ },
+ "1804": {
+  "name": "Lotus",
+  "heroId": 80,
+  "category": "Starlight"
+ },
+ "1805": {
+  "name": "Amethyst Dance",
+  "heroId": 80,
+  "category": "Special"
+ },
+ "1806": {
+  "name": "Lady Crane",
+  "heroId": 80,
+  "category": "Luckybox"
+ },
+ "1807": {
+  "name": "Sakura Wishes",
+  "heroId": 80,
+  "category": "Special"
+ },
+ "1808": {
+  "name": "Summer Breeze",
+  "heroId": 80,
+  "category": "Summer"
+ },
+ "1809": {
+  "name": "Psion of Tomorrow",
+  "heroId": 80,
+  "category": "Legend"
+ },
+ "1811": {
+  "name": "Astrologer",
+  "heroId": 81,
+  "category": "Basic"
+ },
+ "1812": {
+  "name": "Ruddy Dusk",
+  "heroId": 81,
+  "category": "Basic"
+ },
+ "1813": {
+  "name": "Poison Vine",
+  "heroId": 81,
+  "category": "Elite"
+ },
+ "1814": {
+  "name": "Lady Thief",
+  "heroId": 81,
+  "category": "Special"
+ },
+ "1815": {
+  "name": "Cleopatra",
+  "heroId": 81,
+  "category": "Starlight"
+ },
+ "1816": {
+  "name": "Blazing Shadow",
+  "heroId": 81,
+  "category": "Epic"
+ },
+ "1817": {
+  "name": "The Foreseer",
+  "heroId": 81,
+  "category": "M Series"
+ },
+ "1818": {
+  "name": "Light Envoy",
+  "heroId": 81,
+  "category": "Collector"
+ },
+ "1819": {
+  "name": "Astral Muse",
+  "heroId": 81,
+  "category": "Sparkle"
+ },
+ "1821": {
+  "name": "Executioner",
+  "heroId": 82,
+  "category": "Basic"
+ },
+ "1822": {
+  "name": "Abyss Guard",
+  "heroId": 82,
+  "category": "Basic"
+ },
+ "1823": {
+  "name": "Flare",
+  "heroId": 82,
+  "category": "Elite"
+ },
+ "1824": {
+  "name": "Hammer Giant",
+  "heroId": 82,
+  "category": "Special"
+ },
+ "1825": {
+  "name": "Rustwreck",
+  "heroId": 82,
+  "category": "Season"
+ },
+ "1826": {
+  "name": "Flames of Judgment",
+  "heroId": 82,
+  "category": "Epic"
+ },
+ "1827": {
+  "name": "Soulblight Tyrant",
+  "heroId": 82,
+  "category": "Collector"
+ },
+ "1828": {
+  "name": "Terizla's New Skin",
+  "heroId": 82,
+  "category": "Starlight"
+ },
+ "1831": {
+  "name": "Firaga Armor",
+  "heroId": 83,
+  "category": "Basic"
+ },
+ "1832": {
+  "name": "Blue Storm",
+  "heroId": 83,
+  "category": "Basic"
+ },
+ "1833": {
+  "name": "Moto Drifter",
+  "heroId": 83,
+  "category": "Elite"
+ },
+ "1834": {
+  "name": "Graffiti Fashion",
+  "heroId": 83,
+  "category": "Starlight"
+ },
+ "1835": {
+  "name": "Tesla Maniac",
+  "heroId": 83,
+  "category": "Dawning Stars"
+ },
+ "1836": {
+  "name": "Bumblebee",
+  "heroId": 83,
+  "category": "Transformers"
+ },
+ "1837": {
+  "name": "Pecados Rioter",
+  "heroId": 83,
+  "category": "Elite"
+ },
+ "1838": {
+  "name": "Invoker's Flame",
+  "heroId": 83,
+  "category": "Legend"
+ },
+ "1839": {
+  "name": "X.Borg's New Skin",
+  "heroId": 83,
+  "category": "Dawning Stars"
+ },
+ "1841": {
+  "name": "Cyan Finch",
+  "heroId": 84,
+  "category": "Basic"
+ },
+ "1842": {
+  "name": "Fiery Dance",
+  "heroId": 84,
+  "category": "Basic"
+ },
+ "1843": {
+  "name": "Street Punk",
+  "heroId": 84,
+  "category": "Starlight"
+ },
+ "1844": {
+  "name": "Night Shade",
+  "heroId": 84,
+  "category": "Epic"
+ },
+ "1845": {
+  "name": "Cosmo Guard",
+  "heroId": 84,
+  "category": "Special"
+ },
+ "1846": {
+  "name": "Serene Plume",
+  "heroId": 84,
+  "category": "Collector"
+ },
+ "1847": {
+  "name": "M-World Ling",
+  "heroId": 84,
+  "category": "M-World"
+ },
+ "1848": {
+  "name": "Lord Shen",
+  "heroId": 84,
+  "category": "Kung Fu Panda"
+ },
+ "1849": {
+  "name": "Coming Soon",
+  "heroId": 84,
+  "category": "Starlight"
+ },
+ "1851": {
+  "name": "Prince of the Abyss",
+  "heroId": 85,
+  "category": "Basic"
+ },
+ "1852": {
+  "name": "Scalebore",
+  "heroId": 85,
+  "category": "Basic"
+ },
+ "1853": {
+  "name": "Orochi Chris",
+  "heroId": 85,
+  "category": "KOF"
+ },
+ "1854": {
+  "name": "Ruins Scavenger",
+  "heroId": 85,
+  "category": "Starlight"
+ },
+ "1855": {
+  "name": "Prince of Light",
+  "heroId": 85,
+  "category": "Starlight"
+ },
+ "1856": {
+  "name": "V.E.N.O.M. Cobra",
+  "heroId": 85,
+  "category": "Epic"
+ },
+ "1857": {
+  "name": "Naraka Flame",
+  "heroId": 85,
+  "category": "Collector"
+ },
+ "1858": {
+  "name": "Gon",
+  "heroId": 85,
+  "category": "Hunter x Hunter"
+ },
+ "1859": {
+  "name": "Guile (Outfit 2)",
+  "heroId": 85,
+  "category": "Street Fighter"
+ },
+ "1861": {
+  "name": "Little Witch",
+  "heroId": 86,
+  "category": "Basic"
+ },
+ "1862": {
+  "name": "School Idol",
+  "heroId": 86,
+  "category": "Basic"
+ },
+ "1863": {
+  "name": "Star Student",
+  "heroId": 86,
+  "category": "Elite"
+ },
+ "1864": {
+  "name": "Future Star",
+  "heroId": 86,
+  "category": "Special"
+ },
+ "1865": {
+  "name": "Haunted Doll",
+  "heroId": 86,
+  "category": "Special"
+ },
+ "1866": {
+  "name": "Neobeast Lylia",
+  "heroId": 86,
+  "category": "Neobeasts"
+ },
+ "1867": {
+  "name": "Magitech Arsenal",
+  "heroId": 86,
+  "category": "Starlight"
+ },
+ "1868": {
+  "name": "Dragon Charmer",
+  "heroId": 86,
+  "category": "Collector"
+ },
+ "1869": {
+  "name": "Phantasmal Revelry",
+  "heroId": 86,
+  "category": "Epic"
+ },
+ "1871": {
+  "name": "Mystic Tortoise",
+  "heroId": 87,
+  "category": "Basic"
+ },
+ "1872": {
+  "name": "Wild Totem",
+  "heroId": 87,
+  "category": "Basic"
+ },
+ "1873": {
+  "name": "Badass Roller",
+  "heroId": 87,
+  "category": "Elite"
+ },
+ "1874": {
+  "name": "Ba-rista",
+  "heroId": 87,
+  "category": "Special"
+ },
+ "1875": {
+  "name": "Black Tortoise",
+  "heroId": 87,
+  "category": "Season"
+ },
+ "1876": {
+  "name": "Dauntless Shield",
+  "heroId": 87,
+  "category": "Special"
+ },
+ "1877": {
+  "name": "Aegis of Honor",
+  "heroId": 87,
+  "category": "Epic"
+ },
+ "1881": {
+  "name": "Wild-oats Fist",
+  "heroId": 88,
+  "category": "Basic"
+ },
+ "1882": {
+  "name": "Winter Guard",
+  "heroId": 88,
+  "category": "Basic"
+ },
+ "1883": {
+  "name": "Combat Maiden",
+  "heroId": 88,
+  "category": "Starlight"
+ },
+ "1884": {
+  "name": "Dragon Armor",
+  "heroId": 88,
+  "category": "Epic"
+ },
+ "1885": {
+  "name": "Spirited Gauntlet",
+  "heroId": 88,
+  "category": "Season"
+ },
+ "1886": {
+  "name": "Rogue Talon",
+  "heroId": 88,
+  "category": "Special"
+ },
+ "1887": {
+  "name": "Mai Shiranui",
+  "heroId": 88,
+  "category": "KOF"
+ },
+ "1888": {
+  "name": "Masha's New Skin",
+  "heroId": 88,
+  "category": "Epic"
+ },
+ "1891": {
+  "name": "Agile Tiger",
+  "heroId": 89,
+  "category": "Basic"
+ },
+ "1892": {
+  "name": "Darting Star",
+  "heroId": 89,
+  "category": "Basic"
+ },
+ "1893": {
+  "name": "Shoujo Commander",
+  "heroId": 89,
+  "category": "Elite"
+ },
+ "1894": {
+  "name": "Teen Pop",
+  "heroId": 89,
+  "category": "Starlight"
+ },
+ "1895": {
+  "name": "Pixel Blast",
+  "heroId": 89,
+  "category": "Collector"
+ },
+ "1896": {
+  "name": "E-girl",
+  "heroId": 89,
+  "category": "MPL"
+ },
+ "1897": {
+  "name": "M-World Wanwan",
+  "heroId": 89,
+  "category": "M-World"
+ },
+ "1898": {
+  "name": "Flying Swallow",
+  "heroId": 89,
+  "category": "Dawning Stars"
+ },
+ "1899": {
+  "name": "Summer Splash",
+  "heroId": 89,
+  "category": "Summer"
+ },
+ "1901": {
+  "name": "Imperial Knightess",
+  "heroId": 90,
+  "category": "Basic"
+ },
+ "1902": {
+  "name": "Hallowed Lance",
+  "heroId": 90,
+  "category": "Basic"
+ },
+ "1903": {
+  "name": "Midnight Justice",
+  "heroId": 90,
+  "category": "Elite"
+ },
+ "1904": {
+  "name": "Pure Heroine",
+  "heroId": 90,
+  "category": "Starlight"
+ },
+ "1905": {
+  "name": "Queen Frost",
+  "heroId": 90,
+  "category": "Collector"
+ },
+ "1906": {
+  "name": "Future Cop",
+  "heroId": 90,
+  "category": "Elite"
+ },
+ "1907": {
+  "name": "Verdant Lancer",
+  "heroId": 90,
+  "category": "Elite"
+ },
+ "1908": {
+  "name": "Alluring Mystique",
+  "heroId": 90,
+  "category": "Special"
+ },
+ "1909": {
+  "name": "Classroom Charm",
+  "heroId": 90,
+  "category": "Special"
+ },
+ "1911": {
+  "name": "Embrace of Night",
+  "heroId": 91,
+  "category": "Basic"
+ },
+ "1912": {
+  "name": "Wisteria Count",
+  "heroId": 91,
+  "category": "Basic"
+ },
+ "1913": {
+  "name": "The Illusionist",
+  "heroId": 91,
+  "category": "Elite"
+ },
+ "1914": {
+  "name": "Phantom Count",
+  "heroId": 91,
+  "category": "Special"
+ },
+ "1915": {
+  "name": "Stargazer",
+  "heroId": 91,
+  "category": "Starlight"
+ },
+ "1916": {
+  "name": "Crimson Wings",
+  "heroId": 91,
+  "category": "Collector"
+ },
+ "1917": {
+  "name": "Hisoka",
+  "heroId": 91,
+  "category": "Hunter x Hunter"
+ },
+ "1918": {
+  "name": "Vessel of Gluttony",
+  "heroId": 91,
+  "category": "Soul Vessels"
+ },
+ "1921": {
+  "name": "Shadow of Twilight",
+  "heroId": 92,
+  "category": "Basic"
+ },
+ "1922": {
+  "name": "Wisteria Countess",
+  "heroId": 92,
+  "category": "Basic"
+ },
+ "1923": {
+  "name": "Magician Girl",
+  "heroId": 92,
+  "category": "Elite"
+ },
+ "1924": {
+  "name": "Phantom Countess",
+  "heroId": 92,
+  "category": "Special"
+ },
+ "1925": {
+  "name": "Astral Arcana",
+  "heroId": 92,
+  "category": "Epic"
+ },
+ "1926": {
+  "name": "Carmilla's New Skin",
+  "heroId": 92,
+  "category": "Starlight"
+ },
+ "1931": {
+  "name": "Ocean Gladiator",
+  "heroId": 93,
+  "category": "Basic"
+ },
+ "1932": {
+  "name": "Reactor Core",
+  "heroId": 93,
+  "category": "Basic"
+ },
+ "1933": {
+  "name": "Fuel Turbine",
+  "heroId": 93,
+  "category": "Elite"
+ },
+ "1934": {
+  "name": "Space Mech",
+  "heroId": 93,
+  "category": "Starlight"
+ },
+ "1935": {
+  "name": "Rune Sentinel",
+  "heroId": 93,
+  "category": "Epic"
+ },
+ "1936": {
+  "name": "Mecha Infernus",
+  "heroId": 93,
+  "category": "Collector"
+ },
+ "1937": {
+  "name": "Sunken Curse",
+  "heroId": 93,
+  "category": "Epic"
+ },
+ "1938": {
+  "name": "Maelstrom Lurker",
+  "heroId": 93,
+  "category": "Elite"
+ },
+ "1941": {
+  "name": "Icefield Companions",
+  "heroId": 94,
+  "category": "Basic"
+ },
+ "1942": {
+  "name": "Hunting Pals",
+  "heroId": 94,
+  "category": "Basic"
+ },
+ "1943": {
+  "name": "Tribal Howl",
+  "heroId": 94,
+  "category": "Elite"
+ },
+ "1944": {
+  "name": "Trouble Makers",
+  "heroId": 94,
+  "category": "Starlight"
+ },
+ "1945": {
+  "name": "Soundwave & Ravage",
+  "heroId": 94,
+  "category": "Transformers"
+ },
+ "1946": {
+  "name": "Spirit of the Brush",
+  "heroId": 94,
+  "category": "Collector"
+ },
+ "1947": {
+  "name": "Proto Hunter",
+  "heroId": 94,
+  "category": "Atomic"
+ },
+ "1948": {
+  "name": "Flamehide Thane",
+  "heroId": 94,
+  "category": "Elite"
+ },
+ "1951": {
+  "name": "Black Dragon",
+  "heroId": 95,
+  "category": "Basic"
+ },
+ "1952": {
+  "name": "Emerald Dragon",
+  "heroId": 95,
+  "category": "Basic"
+ },
+ "1953": {
+  "name": "Biohazard",
+  "heroId": 95,
+  "category": "Starlight"
+ },
+ "1954": {
+  "name": "Blood Serpent",
+  "heroId": 95,
+  "category": "Collector"
+ },
+ "1955": {
+  "name": "Exorcist Yu Zhong",
+  "heroId": 95,
+  "category": "Exorcist"
+ },
+ "1956": {
+  "name": "Dragon of Umber Earth",
+  "heroId": 95,
+  "category": "Epic"
+ },
+ "1957": {
+  "name": "Dragon's Shade",
+  "heroId": 95,
+  "category": "M Series"
+ },
+ "1958": {
+  "name": "Cosmic Dragon",
+  "heroId": 95,
+  "category": "Abyss"
+ },
+ "1959": {
+  "name": "Tidescale Sealord",
+  "heroId": 95,
+  "category": "Atomic"
+ },
+ "1961": {
+  "name": "Yin-yang Geomancer",
+  "heroId": 96,
+  "category": "Basic"
+ },
+ "1962": {
+  "name": "Yin-yang Mage",
+  "heroId": 96,
+  "category": "Basic"
+ },
+ "1963": {
+  "name": "Tenko",
+  "heroId": 96,
+  "category": "Elite"
+ },
+ "1964": {
+  "name": "Dawning Fortune",
+  "heroId": 96,
+  "category": "Lunar Fest"
+ },
+ "1965": {
+  "name": "Siren Priestess",
+  "heroId": 96,
+  "category": "Starlight"
+ },
+ "1966": {
+  "name": "Elysium Guardian",
+  "heroId": 96,
+  "category": "Collector"
+ },
+ "1967": {
+  "name": "Oracle of Sol",
+  "heroId": 96,
+  "category": "Epic"
+ },
+ "1968": {
+  "name": "Starborne Matron",
+  "heroId": 96,
+  "category": "Mistbenders"
+ },
+ "1969": {
+  "name": "Lady Dragon",
+  "heroId": 96,
+  "category": "Mistbenders"
+ },
+ "1971": {
+  "name": "Shadow Ranger",
+  "heroId": 97,
+  "category": "Basic"
+ },
+ "1972": {
+  "name": "Honor Blade",
+  "heroId": 97,
+  "category": "Basic"
+ },
+ "1973": {
+  "name": "Street Thrasher",
+  "heroId": 97,
+  "category": "Starlight"
+ },
+ "1974": {
+  "name": "Death Oath",
+  "heroId": 97,
+  "category": "Collector"
+ },
+ "1975": {
+  "name": "Moonblade",
+  "heroId": 97,
+  "category": "Special"
+ },
+ "1976": {
+  "name": "Panigale V4S Rider",
+  "heroId": 97,
+  "category": "Ducati"
+ },
+ "1977": {
+  "name": "Quantum Edge",
+  "heroId": 97,
+  "category": "MPL"
+ },
+ "1978": {
+  "name": "Phantom Mirage",
+  "heroId": 97,
+  "category": "Epic"
+ },
+ "1979": {
+  "name": "Vessel of Pride",
+  "heroId": 97,
+  "category": "Soul Vessels"
+ },
+ "1981": {
+  "name": "Desert Scimitar",
+  "heroId": 98,
+  "category": "Basic"
+ },
+ "1982": {
+  "name": "Prince of Sand",
+  "heroId": 98,
+  "category": "Basic"
+ },
+ "1983": {
+  "name": "Crescent Scimitar",
+  "heroId": 98,
+  "category": "Elite"
+ },
+ "1984": {
+  "name": "Wave Strider",
+  "heroId": 98,
+  "category": "Epic"
+ },
+ "1985": {
+  "name": "Desert Salamander",
+  "heroId": 98,
+  "category": "Season"
+ },
+ "1986": {
+  "name": "Lotus Warrior",
+  "heroId": 98,
+  "category": "Starlight"
+ },
+ "1991": {
+  "name": "Dino Rider",
+  "heroId": 99,
+  "category": "Basic"
+ },
+ "1992": {
+  "name": "Armored Lizard",
+  "heroId": 99,
+  "category": "Basic"
+ },
+ "1993": {
+  "name": "Toy Rex",
+  "heroId": 99,
+  "category": "Elite"
+ },
+ "1994": {
+  "name": "Baratstein",
+  "heroId": 99,
+  "category": "Special"
+ },
+ "1995": {
+  "name": "War Chief",
+  "heroId": 99,
+  "category": "Season"
+ },
+ "1996": {
+  "name": "Sunken Predator",
+  "heroId": 99,
+  "category": "Epic"
+ },
+ "2001": {
+  "name": "The Lone Star",
+  "heroId": 100,
+  "category": "Basic"
+ },
+ "2002": {
+  "name": "Nameless Stray",
+  "heroId": 100,
+  "category": "Basic"
+ },
+ "2003": {
+  "name": "S.T.U.N. Brody",
+  "heroId": 100,
+  "category": "S.T.U.N."
+ },
+ "2004": {
+  "name": "Lethal Fang",
+  "heroId": 100,
+  "category": "Starlight"
+ },
+ "2005": {
+  "name": "Ore-chemist",
+  "heroId": 100,
+  "category": "Collector"
+ },
+ "2006": {
+  "name": "Quantum Grip",
+  "heroId": 100,
+  "category": "MPL"
+ },
+ "2007": {
+  "name": "APBren",
+  "heroId": 100,
+  "category": "Champion"
+ },
+ "2008": {
+  "name": "Neobeast Brody",
+  "heroId": 100,
+  "category": "Neobeasts"
+ },
+ "2009": {
+  "name": "Reserved String",
+  "heroId": 100,
+  "category": "Neobeasts"
+ },
+ "2011": {
+  "name": "Astrowarden",
+  "heroId": 101,
+  "category": "Basic"
+ },
+ "2012": {
+  "name": "Forest Hymn",
+  "heroId": 101,
+  "category": "Basic"
+ },
+ "2013": {
+  "name": "Ruin Protectress",
+  "heroId": 101,
+  "category": "Elite"
+ },
+ "2014": {
+  "name": "Flame Lotus",
+  "heroId": 101,
+  "category": "Starlight"
+ },
+ "2015": {
+  "name": "Witch of the Equinox",
+  "heroId": 101,
+  "category": "Epic"
+ },
+ "2021": {
+  "name": "Swift Plume",
+  "heroId": 102,
+  "category": "Basic"
+ },
+ "2022": {
+  "name": "Unrestrained Delight",
+  "heroId": 102,
+  "category": "Basic"
+ },
+ "2023": {
+  "name": "Floral Crown",
+  "heroId": 102,
+  "category": "Elite"
+ },
+ "2024": {
+  "name": "Dream Groove",
+  "heroId": 102,
+  "category": "MPL"
+ },
+ "2025": {
+  "name": "Arcane Verdict",
+  "heroId": 102,
+  "category": "Special"
+ },
+ "2026": {
+  "name": "Dreambound Pixie",
+  "heroId": 102,
+  "category": "Epic"
+ },
+ "2031": {
+  "name": "The Heavenly Fist",
+  "heroId": 103,
+  "category": "Basic"
+ },
+ "2032": {
+  "name": "Death Blow",
+  "heroId": 103,
+  "category": "Basic"
+ },
+ "2033": {
+  "name": "Manny Pacquiao",
+  "heroId": 103,
+  "category": "Manny Pacquiao"
+ },
+ "2034": {
+  "name": "Underground Boxer",
+  "heroId": 103,
+  "category": "Special"
+ },
+ "2035": {
+  "name": "Golden Fist",
+  "heroId": 103,
+  "category": "Starlight"
+ },
+ "2036": {
+  "name": "Fists of Light",
+  "heroId": 103,
+  "category": "Special"
+ },
+ "2037": {
+  "name": "Blazing Tiger",
+  "heroId": 103,
+  "category": "Collector"
+ },
+ "2038": {
+  "name": "Terry Bogard",
+  "heroId": 103,
+  "category": "KOF"
+ },
+ "2039": {
+  "name": "Fist of Glory",
+  "heroId": 103,
+  "category": "Epic"
+ },
+ "2041": {
+  "name": "Swamp Spirits",
+  "heroId": 104,
+  "category": "Basic"
+ },
+ "2042": {
+  "name": "Verdant Enchanter",
+  "heroId": 104,
+  "category": "Basic"
+ },
+ "2043": {
+  "name": "Jellyman",
+  "heroId": 104,
+  "category": "Special"
+ },
+ "2044": {
+  "name": "Patrick",
+  "heroId": 104,
+  "category": "SpongeBob"
+ },
+ "2045": {
+  "name": "Abominable Snowgloo",
+  "heroId": 104,
+  "category": "Elite"
+ },
+ "2051": {
+  "name": "Dawnbreak Soldier",
+  "heroId": 105,
+  "category": "Basic"
+ },
+ "2052": {
+  "name": "X Factor",
+  "heroId": 105,
+  "category": "Basic"
+ },
+ "2053": {
+  "name": "Blitz Attack",
+  "heroId": 105,
+  "category": "Elite"
+ },
+ "2054": {
+  "name": "Space Agent",
+  "heroId": 105,
+  "category": "Starlight"
+ },
+ "2055": {
+  "name": "Light Chaser",
+  "heroId": 105,
+  "category": "M Series"
+ },
+ "2056": {
+  "name": "Stellar Brilliance",
+  "heroId": 105,
+  "category": "Abyss"
+ },
+ "2057": {
+  "name": "Vibrant Fiesta",
+  "heroId": 105,
+  "category": "Special"
+ },
+ "2058": {
+  "name": "Not Available",
+  "heroId": 105,
+  "category": "Epic"
+ },
+ "2059": {
+  "name": "Scarlet Elegy",
+  "heroId": 105,
+  "category": "Epic"
+ },
+ "2061": {
+  "name": "Chains of Sin",
+  "heroId": 106,
+  "category": "Basic"
+ },
+ "2062": {
+  "name": "Monolith Watcher",
+  "heroId": 106,
+  "category": "Basic"
+ },
+ "2063": {
+  "name": "Calamity",
+  "heroId": 106,
+  "category": "Starlight"
+ },
+ "2064": {
+  "name": "Matrix Maverick",
+  "heroId": 106,
+  "category": "Starlight"
+ },
+ "2065": {
+  "name": "Exorcist Phoveus",
+  "heroId": 106,
+  "category": "Exorcist"
+ },
+ "2066": {
+  "name": "New Phoveus Collector Skin",
+  "heroId": 106,
+  "category": "Exorcist"
+ },
+ "2071": {
+  "name": "Spacetime Walker",
+  "heroId": 107,
+  "category": "Basic"
+ },
+ "2072": {
+  "name": "Time Wielder",
+  "heroId": 107,
+  "category": "Basic"
+ },
+ "2073": {
+  "name": "Chaos Hunter",
+  "heroId": 107,
+  "category": "Elite"
+ },
+ "2074": {
+  "name": "Captain Chrono",
+  "heroId": 107,
+  "category": "Starlight"
+ },
+ "2075": {
+  "name": "Tidal Lord",
+  "heroId": 107,
+  "category": "Collector"
+ },
+ "2076": {
+  "name": "Temporal Vortex",
+  "heroId": 107,
+  "category": "Special"
+ },
+ "2077": {
+  "name": "Archon of Knowledge",
+  "heroId": 107,
+  "category": "Epic"
+ },
+ "2078": {
+  "name": "Sanguine Steward",
+  "heroId": 107,
+  "category": "Epic"
+ },
+ "2079": {
+  "name": "Tempus Admiral",
+  "heroId": 107,
+  "category": "Elite"
+ },
+ "2081": {
+  "name": "Warrior of Ferocity",
+  "heroId": 108,
+  "category": "Basic"
+ },
+ "2082": {
+  "name": "Berserker",
+  "heroId": 108,
+  "category": "Basic"
+ },
+ "2083": {
+  "name": "Barren Pioneer",
+  "heroId": 108,
+  "category": "Elite"
+ },
+ "2084": {
+  "name": "War Lion",
+  "heroId": 108,
+  "category": "Special"
+ },
+ "2085": {
+  "name": "Ironmane Reaver",
+  "heroId": 108,
+  "category": "Season"
+ },
+ "2086": {
+  "name": "Starwake Corsair",
+  "heroId": 108,
+  "category": "Starlight"
+ },
+ "2087": {
+  "name": "Reserved String",
+  "heroId": 108,
+  "category": "Legend"
+ },
+ "2091": {
+  "name": "Duke of Shards",
+  "heroId": 109,
+  "category": "Basic"
+ },
+ "2092": {
+  "name": "Night's Edge",
+  "heroId": 109,
+  "category": "Basic"
+ },
+ "2093": {
+  "name": "Noble Crest",
+  "heroId": 109,
+  "category": "Elite"
+ },
+ "2094": {
+  "name": "Cyber Assassin",
+  "heroId": 109,
+  "category": "Starlight"
+ },
+ "2095": {
+  "name": "Vessel of Deceit",
+  "heroId": 109,
+  "category": "Soul Vessels"
+ },
+ "2096": {
+  "name": "Falcon of Light",
+  "heroId": 109,
+  "category": "Special"
+ },
+ "2097": {
+  "name": "Soul Reaver",
+  "heroId": 109,
+  "category": "Collector"
+ },
+ "2098": {
+  "name": "Reserved String",
+  "heroId": 109,
+  "category": "Epic"
+ },
+ "2101": {
+  "name": "Prophetess of the Night",
+  "heroId": 110,
+  "category": "Basic"
+ },
+ "2102": {
+  "name": "Twilight Charmer",
+  "heroId": 110,
+  "category": "Basic"
+ },
+ "2103": {
+  "name": "Archmagister",
+  "heroId": 110,
+  "category": "Elite"
+ },
+ "2104": {
+  "name": "Cyber Agent",
+  "heroId": 110,
+  "category": "Starlight"
+ },
+ "2105": {
+  "name": "Celestial Judicator",
+  "heroId": 110,
+  "category": "Collector"
+ },
+ "2106": {
+  "name": "Dark Nexus",
+  "heroId": 110,
+  "category": "Epic"
+ },
+ "2107": {
+  "name": "Grand Gala",
+  "heroId": 110,
+  "category": "Season"
+ },
+ "2108": {
+  "name": "Jewel of Envy",
+  "heroId": 110,
+  "category": "Abyss"
+ },
+ "2111": {
+  "name": "Ancient Guard",
+  "heroId": 111,
+  "category": "Basic"
+ },
+ "2112": {
+  "name": "Celestial Safeguard",
+  "heroId": 111,
+  "category": "Basic"
+ },
+ "2113": {
+  "name": "Ancient Warden",
+  "heroId": 111,
+  "category": "Starlight"
+ },
+ "2114": {
+  "name": "Red Bastion",
+  "heroId": 111,
+  "category": "Collector"
+ },
+ "2115": {
+  "name": "Beyond the Clouds Edith",
+  "heroId": 111,
+  "category": "Beyond the Clouds"
+ },
+ "2116": {
+  "name": "Prismatic Sentinel",
+  "heroId": 111,
+  "category": "MPL"
+ },
+ "2117": {
+  "name": "Skyward Anthem",
+  "heroId": 111,
+  "category": "Epic"
+ },
+ "2118": {
+  "name": "Verdant Knight",
+  "heroId": 111,
+  "category": "Elite"
+ },
+ "2121": {
+  "name": "The Budding Hope",
+  "heroId": 112,
+  "category": "Basic"
+ },
+ "2122": {
+  "name": "Springtide",
+  "heroId": 112,
+  "category": "Basic"
+ },
+ "2123": {
+  "name": "Fluffy Dream",
+  "heroId": 112,
+  "category": "Sanrio"
+ },
+ "2124": {
+  "name": "Paw Power",
+  "heroId": 112,
+  "category": "Elite"
+ },
+ "2125": {
+  "name": "Yatai Waitress",
+  "heroId": 112,
+  "category": "Summer"
+ },
+ "2126": {
+  "name": "Melody of Light",
+  "heroId": 112,
+  "category": "Collector"
+ },
+ "2127": {
+  "name": "Herald of Autumn",
+  "heroId": 112,
+  "category": "Epic"
+ },
+ "2128": {
+  "name": "Floryn's New Skin",
+  "heroId": 112,
+  "category": "Epic"
+ },
+ "2131": {
+  "name": "Martial Genius",
+  "heroId": 113,
+  "category": "Basic"
+ },
+ "2132": {
+  "name": "Fists of Valor",
+  "heroId": 113,
+  "category": "Basic"
+ },
+ "2133": {
+  "name": "M-World Yin",
+  "heroId": 113,
+  "category": "M-World"
+ },
+ "2134": {
+  "name": "Yuji Itadori",
+  "heroId": 113,
+  "category": "Jujutsu Kaisen"
+ },
+ "2135": {
+  "name": "Eternal Guardian",
+  "heroId": 113,
+  "category": "Starlight"
+ },
+ "2136": {
+  "name": "Eren",
+  "heroId": 113,
+  "category": "Attack on Titan"
+ },
+ "2137": {
+  "name": "Dauntless Battlelord",
+  "heroId": 113,
+  "category": "Collector"
+ },
+ "2141": {
+  "name": "Cursed Needle",
+  "heroId": 114,
+  "category": "Basic"
+ },
+ "2142": {
+  "name": "Twinge Weaver",
+  "heroId": 114,
+  "category": "Basic"
+ },
+ "2143": {
+  "name": "Nobara Kugisaki",
+  "heroId": 114,
+  "category": "Jujutsu Kaisen"
+ },
+ "2144": {
+  "name": "Nightwalker",
+  "heroId": 114,
+  "category": "Starlight"
+ },
+ "2145": {
+  "name": "SPARKLE Melissa",
+  "heroId": 114,
+  "category": "Atomic"
+ },
+ "2146": {
+  "name": "Umbra Bloom",
+  "heroId": 114,
+  "category": "Collector"
+ },
+ "2147": {
+  "name": "Melissa's New Skin",
+  "heroId": 114,
+  "category": "Epic"
+ },
+ "2151": {
+  "name": "Defier of Light",
+  "heroId": 115,
+  "category": "Basic"
+ },
+ "2152": {
+  "name": "Verdict of Light",
+  "heroId": 115,
+  "category": "Basic"
+ },
+ "2153": {
+  "name": "Satoru Gojo",
+  "heroId": 115,
+  "category": "Jujutsu Kaisen"
+ },
+ "2154": {
+  "name": "Hardlight Artificer",
+  "heroId": 115,
+  "category": "Starlight"
+ },
+ "2155": {
+  "name": "Beyond the Clouds Xavier",
+  "heroId": 115,
+  "category": "Beyond the Clouds"
+ },
+ "2156": {
+  "name": "Sunborn Monarch",
+  "heroId": 115,
+  "category": "Collector"
+ },
+ "2157": {
+  "name": "Xavier's New Skin",
+  "heroId": 115,
+  "category": "Legend"
+ },
+ "2161": {
+  "name": "Scarlet Raven",
+  "heroId": 116,
+  "category": "Basic"
+ },
+ "2162": {
+  "name": "Silent Edge",
+  "heroId": 116,
+  "category": "Basic"
+ },
+ "2163": {
+  "name": "Megumi Fushiguro",
+  "heroId": 116,
+  "category": "Jujutsu Kaisen"
+ },
+ "2164": {
+  "name": "Thunder Warden",
+  "heroId": 116,
+  "category": "Special"
+ },
+ "2165": {
+  "name": "Julian's New Skin",
+  "heroId": 116,
+  "category": "Epic"
+ },
+ "2166": {
+  "name": "Meowkin Tracker",
+  "heroId": 116,
+  "category": "Epic"
+ },
+ "2167": {
+  "name": "Kurapika",
+  "heroId": 116,
+  "category": "Hunter x Hunter"
+ },
+ "2168": {
+  "name": "Julian's New Skin",
+  "heroId": 116,
+  "category": "Epic"
+ },
+ "2169": {
+  "name": "Itachi Uchiha",
+  "heroId": 116,
+  "category": "Naruto"
+ },
+ "2171": {
+  "name": "Rogue Appraiser",
+  "heroId": 117,
+  "category": "Basic"
+ },
+ "2172": {
+  "name": "Regal Renegade",
+  "heroId": 117,
+  "category": "Basic"
+ },
+ "2173": {
+  "name": "Jewel Connoisseur",
+  "heroId": 117,
+  "category": "Elite"
+ },
+ "2174": {
+  "name": "Neobeast Fredrinn",
+  "heroId": 117,
+  "category": "Neobeasts"
+ },
+ "2175": {
+  "name": "SPARKLE Fredrinn",
+  "heroId": 117,
+  "category": "Atomic"
+ },
+ "2176": {
+  "name": "Royal Marshal",
+  "heroId": 117,
+  "category": "Starlight"
+ },
+ "2177": {
+  "name": "Reserved String",
+  "heroId": 117,
+  "category": "Collector"
+ },
+ "2181": {
+  "name": "Flash of Miracle",
+  "heroId": 118,
+  "category": "Basic"
+ },
+ "2182": {
+  "name": "Feline Ranger",
+  "heroId": 118,
+  "category": "Basic"
+ },
+ "2183": {
+  "name": "Reserved String",
+  "heroId": 118,
+  "category": "Epic"
+ },
+ "2184": {
+  "name": "Royal Protector",
+  "heroId": 118,
+  "category": "Elite"
+ },
+ "2185": {
+  "name": "Exostar Scout",
+  "heroId": 118,
+  "category": "Starlight"
+ },
+ "2186": {
+  "name": "ONIC PH",
+  "heroId": 118,
+  "category": "Champion"
+ },
+ "2187": {
+  "name": "Badlands Scrapper",
+  "heroId": 118,
+  "category": "Champion"
+ },
+ "2191": {
+  "name": "Star Rebel",
+  "heroId": 119,
+  "category": "Basic"
+ },
+ "2192": {
+  "name": "Void Star",
+  "heroId": 119,
+  "category": "Basic"
+ },
+ "2193": {
+  "name": "Sugar Glaze",
+  "heroId": 119,
+  "category": "Starlight"
+ },
+ "2194": {
+  "name": "Dragonsworn",
+  "heroId": 119,
+  "category": "Collector"
+ },
+ "2195": {
+  "name": "Lunar Scion",
+  "heroId": 119,
+  "category": "Special"
+ },
+ "2196": {
+  "name": "Novaria's New Skin",
+  "heroId": 119,
+  "category": "Epic"
+ },
+ "2201": {
+  "name": "Lone Lancer",
+  "heroId": 120,
+  "category": "Basic"
+ },
+ "2202": {
+  "name": "Wandering Spear",
+  "heroId": 120,
+  "category": "Basic"
+ },
+ "2203": {
+  "name": "Fury of the Deep",
+  "heroId": 120,
+  "category": "Starlight"
+ },
+ "2204": {
+  "name": "Aeon of Twilight",
+  "heroId": 120,
+  "category": "Collector"
+ },
+ "2205": {
+  "name": "Nephilim Vindicator",
+  "heroId": 120,
+  "category": "Epic"
+ },
+ "2211": {
+  "name": "Arclight Outlaw",
+  "heroId": 121,
+  "category": "Basic"
+ },
+ "2212": {
+  "name": "Shifting Sand",
+  "heroId": 121,
+  "category": "Basic"
+ },
+ "2213": {
+  "name": "Dynamic Streak",
+  "heroId": 121,
+  "category": "Starlight"
+ },
+ "2214": {
+  "name": "Invoker's Command",
+  "heroId": 121,
+  "category": "Legend"
+ },
+ "2215": {
+  "name": "Ixia's New Skin",
+  "heroId": 121,
+  "category": "Collector"
+ },
+ "2221": {
+  "name": "Cosmic Wayfinder",
+  "heroId": 122,
+  "category": "Basic"
+ },
+ "2222": {
+  "name": "Voidwalker",
+  "heroId": 122,
+  "category": "Basic"
+ },
+ "2223": {
+  "name": "Fashion Mogul",
+  "heroId": 122,
+  "category": "Starlight"
+ },
+ "2224": {
+  "name": "The Navigator",
+  "heroId": 122,
+  "category": "Legend"
+ },
+ "2225": {
+  "name": "Spectral Strider",
+  "heroId": 122,
+  "category": "Epic"
+ },
+ "2226": {
+  "name": "Reserved String",
+  "heroId": 122,
+  "category": "Epic"
+ },
+ "2227": {
+  "name": "Reserved String",
+  "heroId": 122,
+  "category": "MPL"
+ },
+ "2231": {
+  "name": "Buoyant Performer",
+  "heroId": 123,
+  "category": "Basic"
+ },
+ "2232": {
+  "name": "Whimsical Carnival",
+  "heroId": 123,
+  "category": "Basic"
+ },
+ "2233": {
+  "name": "Circus Reverie",
+  "heroId": 123,
+  "category": "Starlight"
+ },
+ "2234": {
+  "name": "P.ACE Cici",
+  "heroId": 123,
+  "category": "Epic"
+ },
+ "2241": {
+  "name": "Phase Technician",
+  "heroId": 124,
+  "category": "Basic"
+ },
+ "2242": {
+  "name": "Nexus Engineer",
+  "heroId": 124,
+  "category": "Basic"
+ },
+ "2243": {
+  "name": "Badlands Hiatus",
+  "heroId": 124,
+  "category": "Elite"
+ },
+ "2244": {
+  "name": "Player One",
+  "heroId": 124,
+  "category": "Season"
+ },
+ "2251": {
+  "name": "Beacon of Spirits",
+  "heroId": 125,
+  "category": "Basic"
+ },
+ "2252": {
+  "name": "Ethereal Serenity",
+  "heroId": 125,
+  "category": "Basic"
+ },
+ "2253": {
+  "name": "Emberwisp Mystic",
+  "heroId": 125,
+  "category": "Starlight"
+ },
+ "2254": {
+  "name": "Time-Lost Cranes",
+  "heroId": 125,
+  "category": "Collector"
+ },
+ "2255": {
+  "name": "P.ACE Zhuxin",
+  "heroId": 125,
+  "category": "Epic"
+ },
+ "2256": {
+  "name": "Zhuxin's New Skin",
+  "heroId": 125,
+  "category": "Special"
+ },
+ "2257": {
+  "name": "Zhuxin's New Skin",
+  "heroId": 125,
+  "category": "Special"
+ },
+ "2261": {
+  "name": "Mask of the Immortal",
+  "heroId": 126,
+  "category": "Basic"
+ },
+ "2262": {
+  "name": "Venerated Vigilance",
+  "heroId": 126,
+  "category": "Basic"
+ },
+ "2263": {
+  "name": "Sasuke Uchiha",
+  "heroId": 126,
+  "category": "Naruto"
+ },
+ "2264": {
+  "name": "Project Immortal",
+  "heroId": 126,
+  "category": "Epic"
+ },
+ "2265": {
+  "name": "Frostblade Duelist",
+  "heroId": 126,
+  "category": "Starlight"
+ },
+ "2271": {
+  "name": "Beast of Light",
+  "heroId": 127,
+  "category": "Basic"
+ },
+ "2272": {
+  "name": "Ardent Roar",
+  "heroId": 127,
+  "category": "Basic"
+ },
+ "2273": {
+  "name": "Naruto Uzumaki",
+  "heroId": 127,
+  "category": "Naruto"
+ },
+ "2274": {
+  "name": "Lukas's New Skin",
+  "heroId": 127,
+  "category": "Starlight"
+ },
+ "2281": {
+  "name": "Surging Wave",
+  "heroId": 128,
+  "category": "Basic"
+ },
+ "2282": {
+  "name": "Shimmering Waves",
+  "heroId": 128,
+  "category": "Basic"
+ },
+ "2283": {
+  "name": "Sakura Haruno",
+  "heroId": 128,
+  "category": "Naruto"
+ },
+ "2284": {
+  "name": "Tideborn Sailor",
+  "heroId": 128,
+  "category": "Starlight"
+ },
+ "2285": {
+  "name": "Reserved String",
+  "heroId": 128,
+  "category": "Epic"
+ },
+ "2291": {
+  "name": "Celestial Empress",
+  "heroId": 129,
+  "category": "Basic"
+ },
+ "2292": {
+  "name": "Heavenly Splendor",
+  "heroId": 129,
+  "category": "Basic"
+ },
+ "2293": {
+  "name": "Timeless Jade",
+  "heroId": 129,
+  "category": "Epic"
+ },
+ "2294": {
+  "name": "Sunset Luminance",
+  "heroId": 129,
+  "category": "Starlight"
+ },
+ "2295": {
+  "name": "Zetian's New Skin",
+  "heroId": 129,
+  "category": "Collector"
+ },
+ "2301": {
+  "name": "Sovereign of Dark's End",
+  "heroId": 130,
+  "category": "Basic"
+ },
+ "2302": {
+  "name": "Undying Remnants",
+  "heroId": 130,
+  "category": "Basic"
+ },
+ "2303": {
+  "name": "Magitech Wraith",
+  "heroId": 130,
+  "category": "Starlight"
+ },
+ "2304": {
+  "name": "Imperatrix Arashi",
+  "heroId": 130,
+  "category": "Aspirants"
+ },
+ "2311": {
+  "name": "Shifting Cloud",
+  "heroId": 131,
+  "category": "Basic"
+ },
+ "2312": {
+  "name": "Azure Cloud",
+  "heroId": 131,
+  "category": "Basic"
+ },
+ "2313": {
+  "name": "Reserved String",
+  "heroId": 131,
+  "category": "Starlight"
+ },
+ "2321": {
+  "name": "Soul Photographer",
+  "heroId": 132,
+  "category": "Basic"
+ },
+ "2322": {
+  "name": "Split Shadows",
+  "heroId": 132,
+  "category": "Basic"
+ },
+ "2323": {
+  "name": "Marcel's New StarLight Skin",
+  "heroId": 132,
+  "category": "Starlight"
+ },
+ "2331": {
+  "name": "Fallen Scarlet",
+  "heroId": 133,
+  "category": "Basic"
+ },
+ "2332": {
+  "name": "Gilded Embers",
+  "heroId": 133,
+  "category": "Basic"
+ },
+ "2341": {
+  "name": "Shepherd of Smiles",
+  "heroId": 134,
+  "category": "Basic"
+ },
+ "2342": {
+  "name": "Seabreeze Whimsy",
+  "heroId": 134,
+  "category": "Basic"
+ },
+ "2351": {
+  "name": "Surging Wave",
+  "heroId": 135,
+  "category": "Basic"
+ },
+ "2361": {
+  "name": "Reserved String",
+  "heroId": 136,
+  "category": "Basic"
+ },
+ "2371": {
+  "name": "Reserved String",
+  "heroId": 137,
+  "category": "Basic"
+ },
+ "2381": {
+  "name": "USE",
+  "heroId": 138,
+  "category": "Basic"
+ },
+ "2391": {
+  "name": "Energy Gunner",
+  "heroId": 139,
+  "category": "Basic"
+ },
+ "2401": {
+  "name": "Classic Zilong",
+  "heroId": 140,
+  "category": "Basic"
+ },
+ "2411": {
+  "name": "Classic Yi Sun-shin",
+  "heroId": 141,
+  "category": "Basic"
+ },
+ "2421": {
+  "name": "Classic Vexana",
+  "heroId": 142,
+  "category": "Basic"
+ },
+ "2431": {
+  "name": "Classic Akai",
+  "heroId": 143,
+  "category": "Basic"
+ },
+ "2441": {
+  "name": "Classic Chou",
+  "heroId": 144,
+  "category": "Basic"
+ },
+ "2451": {
+  "name": "Fashion Mogul",
+  "heroId": 145,
+  "category": "Basic"
+ }
+}

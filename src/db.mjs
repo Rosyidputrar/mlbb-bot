@@ -43,6 +43,14 @@ db.exec(`
     user_id INTEGER PRIMARY KEY,
     at      INTEGER NOT NULL
   );
+
+  CREATE TABLE IF NOT EXISTS users (
+    user_id     INTEGER PRIMARY KEY,
+    first_name  TEXT,
+    first_seen  INTEGER NOT NULL,
+    last_seen   INTEGER NOT NULL,
+    stalk_count INTEGER NOT NULL DEFAULT 0
+  );
 `);
 
 const stmts = {
@@ -67,7 +75,22 @@ const stmts = {
   usageGet: db.prepare('SELECT day, kind, count FROM usage ORDER BY day DESC LIMIT ?'),
   blockUser: db.prepare('INSERT OR REPLACE INTO blocked_users (user_id, at) VALUES (?, ?)'),
   isBlocked: db.prepare('SELECT 1 FROM blocked_users WHERE user_id = ?'),
+  unblockUser: db.prepare('DELETE FROM blocked_users WHERE user_id = ?'),
+  blockedList: db.prepare('SELECT user_id, at FROM blocked_users ORDER BY at DESC'),
   unwatchAll: db.prepare('DELETE FROM watchlist WHERE user_id = ?'),
+  userUpsert: db.prepare(
+    `INSERT INTO users (user_id, first_name, first_seen, last_seen, stalk_count)
+     VALUES (?, ?, ?, ?, 0)
+     ON CONFLICT(user_id) DO UPDATE SET
+       first_name = excluded.first_name,
+       last_seen = excluded.last_seen`,
+  ),
+  userBumpStalk: db.prepare('UPDATE users SET stalk_count = stalk_count + 1 WHERE user_id = ?'),
+  userGet: db.prepare('SELECT * FROM users WHERE user_id = ?'),
+  userAll: db.prepare('SELECT * FROM users ORDER BY last_seen DESC'),
+  userCount: db.prepare('SELECT COUNT(*) AS n FROM users'),
+  userActiveCount: db.prepare('SELECT COUNT(*) AS n FROM users WHERE last_seen >= ?'),
+  userTop: db.prepare('SELECT user_id, first_name, stalk_count FROM users ORDER BY stalk_count DESC LIMIT ?'),
 };
 
 export const MAX_WATCH_PER_USER = 10;
@@ -102,5 +125,22 @@ export const store = {
   usageRecent: (limit = 30) => stmts.usageGet.all(limit),
   blockUser: (userId) => stmts.blockUser.run(userId, Date.now()),
   isBlocked: (userId) => Boolean(stmts.isBlocked.get(userId)),
+  unblockUser: (userId) => stmts.unblockUser.run(userId).changes > 0,
+  blockedList: () => stmts.blockedList.all(),
   unwatchAll: (userId) => stmts.unwatchAll.run(userId).changes,
+  /** Catat update dari user (dipanggil middleware logger). */
+  userTouch: (userId, firstName) => {
+    if (!Number.isSafeInteger(userId) || userId <= 0) return;
+    const now = Date.now();
+    stmts.userUpsert.run(userId, String(firstName ?? '?').slice(0, 64), now, now);
+  },
+  userBumpStalk: (userId) => {
+    if (!Number.isSafeInteger(userId) || userId <= 0) return;
+    stmts.userBumpStalk.run(userId);
+  },
+  userGet: (userId) => stmts.userGet.get(userId) ?? null,
+  userAll: () => stmts.userAll.all(),
+  userCount: () => stmts.userCount.get().n,
+  userActiveCount: (sinceMs) => stmts.userActiveCount.get(sinceMs).n,
+  userTop: (limit = 10) => stmts.userTop.all(limit),
 };

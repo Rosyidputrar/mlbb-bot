@@ -158,6 +158,7 @@ export const runStalk = async (ctx, ids, { force = false } = {}) => {
   const target = `${ids.roleId} (${ids.zoneId})`;
   const progressMsg = await ctx.reply(texts.processing(target, 0), { parse_mode: 'HTML' });
   stats.bump('stalkRequests', true);
+  store.userBumpStalk(ctx.from?.id);
 
   try {
     const { result, cached, storedAt } = await fetchPlayer(ids.roleId, ids.zoneId, {

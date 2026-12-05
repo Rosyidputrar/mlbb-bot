@@ -878,15 +878,33 @@ const gameAuth = async (options = {}) => {
     const zoneId = zoneField && zoneField.fields ? sdpInt(zoneField.fields, 0) : options.zoneId;
     if (!account || !sessionKey) throw new MlbbError('game auth did not return an account');
     const upgrade = decodeSdp(Buffer.from(GAME_TEMPLATES.checkUpgrade, 'base64'));
+    setSdp(upgrade[0].fields, 0, account);
     setSdp(upgrade[0].fields, 1, sessionKey);
-    setSdp(upgrade[0].fields, 10, ip);
+    if (zoneId !== undefined && zoneId !== null) {
+      setSdp(upgrade[0].fields, 5, zoneId);
+    }
+    if (ip) {
+      setSdp(upgrade[0].fields, 10, ip);
+    }
     link.writeRaw(authWrap(innerFrame(GAME_OP_UPGRADE, 1, encodeSdp(upgrade))));
     const upgradeFrame = await link.expect(GAME_OP_UPGRADE_SC, timeout);
-    const upgradeNodes = (sdpTag(decodeSdp(upgradeFrame.body), 0) || { fields: [] }).fields || [];
-    const server = sdpText(upgradeNodes, 1);
-    if (!server) throw new MlbbError('game auth did not return a zone address');
+    const upgradeBody = decodeSdp(upgradeFrame.body);
+    const upgradeErr = sdpInt(upgradeBody, 5, 0);
+    const upgradeNodes = (sdpTag(upgradeBody, 0) || { fields: [] }).fields || [];
+    const server =
+      sdpText(upgradeNodes, 1) ||
+      (sdpText(upgradeNodes, 13) || '').split(';')[0]?.trim() ||
+      null;
+    if (!server) {
+      if (upgradeErr < 0) {
+        throw new MlbbError(`game auth upgrade check failed (code ${upgradeErr})`, { code: 'AUTH_UPGRADE_REJECTED' });
+      }
+      throw new MlbbError('game auth did not return a zone address');
+    }
+    const clientVersion = sdpText(upgradeNodes, 2);
+    const resolvedZoneId = sdpInt(upgradeNodes, 0) || zoneId;
     const address = parseServerAddress(server);
-    return { account, sessionKey, ip, zoneId, host: address.host, port: address.port };
+    return { account, sessionKey, ip, zoneId: resolvedZoneId, clientVersion, host: address.host, port: address.port };
   } finally {
     link.close();
   }
@@ -904,9 +922,23 @@ export const guestLogin = async (options = {}) => {
     setSdp(connect[0].fields, 1, auth.sessionKey);
     setSdp(connect[0].fields, 2, auth.zoneId);
     setSdp(connect[0].fields, 7, auth.ip);
-    await session.request(GAME_OP_CONNECT, GAME_OP_CONNECT_SC, encodeSdp(connect));
+    if (auth.clientVersion) {
+      setSdp(connect[0].fields, 4, auth.clientVersion);
+      setSdp(connect[0].fields, 11, auth.clientVersion);
+      setSdp(connect[0].fields, 17, auth.clientVersion);
+    }
+    const connectReply = await session.request(GAME_OP_CONNECT, GAME_OP_CONNECT_SC, encodeSdp(connect));
+    const connectErr = sdpInt(decodeSdp(connectReply.body), 5, 0);
+    if (connectErr < 0) {
+      throw new MlbbError(`game server rejected connect handshake (code ${connectErr})`, { code: 'GAME_CONNECT_REJECTED' });
+    }
     await sleep(options.roleDelay ?? 350);
-    await session.request(GAME_OP_ROLE, GAME_OP_ROLE_SC, Buffer.from(GAME_TEMPLATES.roleInit, 'base64'), 0, 2);
+    const roleNodes = decodeSdp(Buffer.from(GAME_TEMPLATES.roleInit, 'base64'));
+    if (auth.clientVersion) {
+      setSdp(roleNodes[0].fields, 27, auth.clientVersion);
+      setSdp(roleNodes[0].fields, 28, auth.clientVersion);
+    }
+    await session.request(GAME_OP_ROLE, GAME_OP_ROLE_SC, encodeSdp(roleNodes), 0, 2);
     return session;
   } catch (error) {
     link.close();

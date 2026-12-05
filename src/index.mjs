@@ -5,6 +5,7 @@ import { logger } from './middleware/logger.mjs';
 import { access } from './middleware/access.mjs';
 import { rateLimit } from './middleware/ratelimit.mjs';
 import { registerCommands, registerCallbacks, registerTextHandler, registerInline } from './handlers/bot.mjs';
+import { registerOwner } from './handlers/owner.mjs';
 import { startWatcher } from './jobs/watcher.mjs';
 
 const bot = new Bot(config.botToken);
@@ -18,6 +19,7 @@ bot.use((ctx, next) => {
   return next();
 });
 
+registerOwner(bot);
 registerCommands(bot);
 registerCallbacks(bot);
 registerInline(bot);
@@ -54,6 +56,10 @@ const commands = [
   { command: 'help', description: 'Bantuan lengkap' },
 ];
 
+const adminCommands = [
+  { command: 'owner', description: 'Panel owner (statistik, user, broadcast)' },
+];
+
 const main = async () => {
   let me = null;
   for (let attempt = 1; attempt <= 5; attempt += 1) {
@@ -68,6 +74,11 @@ const main = async () => {
   }
   console.log(`[boot] bot @${me.username} (id ${me.id}) siap · node ${process.version} · mode ${config.accessMode}`);
   await bot.api.setMyCommands(commands).catch((e) => console.error('[boot] setMyCommands gagal:', e.message));
+  if (config.adminId) {
+    await bot.api
+      .setMyCommands(adminCommands, { scope: { type: 'chat', chat_id: config.adminId } })
+      .catch((e) => console.error('[boot] setMyCommands admin gagal:', e.message));
+  }
   startWatcher(bot);
   await bot.start({
     onStart: () => console.log('[boot] long polling dimulai'),

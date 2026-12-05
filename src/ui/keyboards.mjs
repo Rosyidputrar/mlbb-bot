@@ -137,3 +137,45 @@ export const refreshCooldownLeft = (userId, roleId, zoneId) => {
   const left = config.refreshCooldownMs - (Date.now() - last);
   return userId === config.adminId ? 0 : Math.max(0, left);
 };
+
+/** Menu utama panel owner (inline, edit-in-place). */
+export const ownerMenuKb = () => ({
+  inline_keyboard: [
+    [
+      btn('📊 Statistik', 'ow:stats', { style: 'primary' }),
+      btn('👥 Pengguna', 'ow:users:0', { style: 'primary' }),
+    ],
+    [
+      btn('🚫 Blokir', 'ow:blocked', { style: 'danger' }),
+      btn('📣 Broadcast', 'ow:bcast', { style: 'success' }),
+    ],
+    [btn('🗑️ Tutup', 'ow:close', { style: 'danger' })],
+  ],
+});
+
+/** Keyboard daftar pengguna (pagination) + kembali ke menu owner. */
+export const ownerUsersKb = (offset, hasMore, hasPrev, perPage = 8) => {
+  const rows = [];
+  const nav = [];
+  if (hasPrev) nav.push(btn('⬅️', `ow:users:${Math.max(0, offset - perPage)}`, { style: 'primary' }));
+  if (hasMore) nav.push(btn('➡️', `ow:users:${offset + perPage}`, { style: 'primary' }));
+  if (nav.length) rows.push(nav);
+  rows.push([btn('🔙 Menu Owner', 'ow:menu', { style: 'success' })]);
+  return { inline_keyboard: rows };
+};
+
+/** Keyboard konfirmasi broadcast: kirim / batal. */
+export const ownerBcastConfirmKb = () => ({
+  inline_keyboard: [
+    [
+      btn('✅ Kirim', 'ow:bcast:go', { style: 'success' }),
+      btn('❌ Batal', 'ow:menu', { style: 'danger' }),
+    ],
+  ],
+});
+
+/** Keyboard status broadcast saat berjalan: batal di tengah jalan. */
+export const ownerBcastRunningKb = () => ({
+  inline_keyboard: [[btn('🛑 Batalkan', 'ow:bcast:cancel', { style: 'danger' })]],
+});
+
